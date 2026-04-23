@@ -1,0 +1,81 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Setup: Instalar dependências",
+            "type": "shell",
+            "command": ".venv\\Scripts\\pip.exe install -e \".[dev]\"",
+            "group": "build",
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "API: FastAPI (porta 8000)",
+            "type": "shell",
+            "command": ".venv\\Scripts\\python.exe",
+            "args": ["-m", "uvicorn", "src.api.main:app", "--reload", "--port", "8000"],
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": { "regexp": "^$" },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^INFO:.*Uvicorn running",
+                    "endsPattern": "^INFO:.*Application startup complete"
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "group": "app"
+            }
+        },
+        {
+            "label": "UI: Streamlit (porta 8501)",
+            "type": "shell",
+            "command": ".venv\\Scripts\\python.exe",
+            "args": ["-m", "streamlit", "run", "src/ui/app.py", "--server.port", "8501"],
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": { "regexp": "^$" },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^$",
+                    "endsPattern": "You can now view your Streamlit app"
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "group": "app"
+            }
+        },
+        {
+            "label": "🚀 Iniciar Aplicação (API + UI)",
+            "dependsOn": ["API: FastAPI (porta 8000)", "UI: Streamlit (porta 8501)"],
+            "dependsOrder": "parallel",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        },
+        {
+            "label": "Testes: pytest",
+            "type": "shell",
+            "command": ".venv\\Scripts\\python.exe",
+            "args": ["-m", "pytest", "tests/", "-v"],
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

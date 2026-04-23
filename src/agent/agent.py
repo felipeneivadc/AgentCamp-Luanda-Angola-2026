@@ -71,8 +71,42 @@ MEDIUM_KEYWORDS = {
     "febre", "dor de cabeça", "náusea", "enjoo", "vômito",
     "diarreia", "dor nas costas", "dor muscular", "tosse persistente",
     "chiado no peito", "formigamento", "cansaço excessivo",
-    "falta de apetite", "tontura",
+    "falta de apetite", "tontura", "dor de barriga", "dor de estômago",
+    "dor de garganta", "dor no corpo", "tosse", "gripe", "resfriado",
+    "alergia", "inchaço", "mal estar",
 }
+
+# Todas as keywords de sintomas combinadas (para detectar se a mensagem contém sintomas)
+ALL_SYMPTOM_KEYWORDS = EMERGENCY_KEYWORDS | HIGH_KEYWORDS | MEDIUM_KEYWORDS
+
+# Indicadores de queixa — frases que sinalizam que o paciente está relatando algo,
+# mesmo que o sintoma específico não esteja nas keywords.
+COMPLAINT_INDICATORS = {
+    "estou com", "estou sentindo", "sinto", "tenho sentido", "tenho tido",
+    "está doendo", "tá doendo", "me dói", "dói muito", "dói quando",
+    "me incomoda", "não consigo", "passei mal", "não estou bem",
+    "estou mal", "me sinto mal", "piorou", "começou a doer",
+}
+
+# Padrões de saudação/apresentação (sem relato de sintomas)
+GREETING_PATTERNS = {
+    "olá", "ola", "oi", "bom dia", "boa tarde", "boa noite", "hello", "hi",
+    "meu nome é", "meu nome e", "me chamo", "eu sou", "prazer",
+    "tudo bem", "como vai", "e aí", "e ai",
+}
+
+
+def _is_greeting_only(text: str) -> bool:
+    """Verifica se o texto é apenas uma saudação/apresentação, sem sintomas."""
+    normalized = text.lower().strip()
+    # Se contém qualquer keyword de sintomas, NÃO é só saudação
+    if any(keyword in normalized for keyword in ALL_SYMPTOM_KEYWORDS):
+        return False
+    # Se contém indicadores de queixa, NÃO é só saudação
+    if any(indicator in normalized for indicator in COMPLAINT_INDICATORS):
+        return False
+    # Verifica se bate com padrões de saudação
+    return any(pattern in normalized for pattern in GREETING_PATTERNS)
 
 # ── Perguntas de acompanhamento ──────────────────────────────────────────────
 # O agente faz no mínimo 2 perguntas antes de classificar a urgência.
@@ -207,16 +241,24 @@ async def process_message(session_id: str, message: str) -> tuple[str, TriageSes
     session = get_or_create_session(session_id)
 
     # ── Fase 1: GREETING ─────────────────────────────────────────────────
-    # Primeira mensagem — registra sintomas e começa a coletar informações
+    # Primeira mensagem — verifica se contém sintomas ou é apenas saudação
     if session.phase == Phase.GREETING:
-        session.symptoms.append(message)
-        session.phase = Phase.COLLECTING
-        question = _get_next_question(session)
-        session.questions_asked += 1
-        return (
-            f"Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n"
-            f"**{question}**"
-        ), session
+        if _is_greeting_only(message):
+            # Saudação ou apresentação sem sintomas → pedir descrição
+            return (
+                f"Olá! 👋 Sou o agente de saúde e estou aqui para te ajudar.\n\n"
+                f"Por favor, me conte: **como você está se sentindo? Tem algum sintoma?**"
+            ), session
+        else:
+            # Paciente relatou algo (sintomas ou queixa) → avança para coleta
+            session.symptoms.append(message)
+            session.phase = Phase.COLLECTING
+            question = _get_next_question(session)
+            session.questions_asked += 1
+            return (
+                f"Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n"
+                f"**{question}**"
+            ), session
 
     # ── Fase 2: COLLECTING ───────────────────────────────────────────────
     # Coleta respostas e faz perguntas de acompanhamento (mínimo 2)

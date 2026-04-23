@@ -1670,5 +1670,207 @@
         "timestamp": "2026-04-23T14:33:26.286794+00:00"
       }
     ]
+  },
+  {
+    "id": "C073",
+    "session_id": "d4f8a091-2b17-4d03-83b6-35b3f7e2460f",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o Joao Santos.",
+        "timestamp": "2026-04-23T16:51:10.013780+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T16:51:10.023235+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C074",
+    "session_id": "2093614a-ff76-4d45-b22f-af848f15fd86",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o João Santos.",
+        "timestamp": "2026-04-23T16:54:54.104387+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T16:54:54.116334+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C075",
+    "session_id": "437eb3f7-e42d-420f-8f0f-c575e7c633cf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o Joao Santos e estou com dor de barriga.",
+        "timestamp": "2026-04-23T17:02:14.725699+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 👋 Sou o agente de saúde e estou aqui para te ajudar.\n\nPor favor, me conte: **como você está se sentindo? Tem algum sintoma?**",
+        "timestamp": "2026-04-23T17:02:14.734036+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C076",
+    "session_id": "511f148c-c0b0-40f1-9d6d-ca9226e3e0ec",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ola, eu sou o Joao Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:11:30.340725+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T17:11:30.349726+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C077",
+    "session_id": "1f91510b-c346-4110-a66c-a38e917a624d",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ola, eu sou o Joao Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:15:42.272486+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! Para confirmar sua identidade, você poderia fornecer seu CPF ou o número da carteirinha do seu plano de saúde?",
+        "timestamp": "2026-04-23T17:15:42.279664+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C078",
+    "session_id": "4c0ff01b-8a85-4e08-84f6-66838c22433a",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou Joao Santos e estou com dor de barriga.",
+        "timestamp": "2026-04-23T17:17:07.593893+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T17:17:07.603345+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C079",
+    "session_id": "75b3d46c-b6ee-4144-a877-f669daf38071",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, sou o João Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:17:55.218656+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T17:17:55.230235+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C080",
+    "session_id": "fbab83bf-f433-4a00-9d26-3a0ca8fef80a",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o João Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:19:35.865671+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T17:19:35.874886+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C081",
+    "session_id": "aa0d7c2a-cb3d-4b34-8b3d-00de34148ba8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ola, eu sou o Joao Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:20:32.967247+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T17:20:32.977826+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C082",
+    "session_id": "06e85791-69a2-4b0d-bc1a-4aa7cccb6a69",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ola, eu sou o Joao Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:21:40.695988+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! Para podermos prosseguir, preciso que você me informe um documento para confirmar sua identidade: pode ser o CPF ou o número da carteirinha do plano de saúde.",
+        "timestamp": "2026-04-23T17:21:40.711653+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C083",
+    "session_id": "3bcddc3b-4ef1-4677-a9f9-486c5549ce92",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o João Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:22:30.867414+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! Para confirmar sua identidade, por favor, me informe seu CPF ou o número da carteirinha do seu plano de saúde.",
+        "timestamp": "2026-04-23T17:22:30.881409+00:00"
+      },
+      {
+        "role": "user",
+        "content": "BS-2026-005678",
+        "timestamp": "2026-04-23T17:23:08.894627+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "João, sua identidade foi confirmada. Você tem 58 anos e possui histórico de diabetes tipo 2 e colesterol alto. Atualmente, você está utilizando metformina e sinvastatina.\n\nAgora, para entender melhor a sua dor de barriga, poderia me informar:\n\n1. Há quanto tempo você está sentindo essa dor?\n2. Em uma escala de 0 a 10, qual a intensidade da dor?",
+        "timestamp": "2026-04-23T17:23:08.905461+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C084",
+    "session_id": "6710e759-7a71-422f-b3f8-93a463ac8f6b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o João Santos e estou com dor de barriga",
+        "timestamp": "2026-04-23T17:28:49.590890+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! Notei que você tem um histórico de diabetes tipo 2 e colesterol alto. Para confirmar sua identidade, por favor, forneça seu CPF ou o número da carteirinha do seu plano de saúde.",
+        "timestamp": "2026-04-23T17:28:49.601957+00:00"
+      }
+    ]
   }
 ]
