@@ -1,0 +1,47 @@
+# ============================================================================
+# terraform.tfvars.example — Exemplo de valores das variáveis
+# ============================================================================
+# COMO USAR:
+#   1. Copie: cp terraform.tfvars.example terraform.tfvars
+#   2. Preencha com seus valores
+#   3. NUNCA commite o terraform.tfvars (já está no .gitignore)
+#
+# Para aplicar:
+#   cd infra/
+#   terraform init
+#   terraform plan
+#   terraform apply
+# ============================================================================
+
+# ── Obrigatório ──────────────────────────────────────────────────────────────
+
+subscription_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+
+# ── Projeto ──────────────────────────────────────────────────────────────────
+
+project_name = "lah"          # live-agent-health (abreviado)
+environment  = "dev"          # dev | stg | prd
+location     = "eastus2"      # Região Azure
+
+# ── AI / LLM ────────────────────────────────────────────────────────────────
+
+ai_model_name         = "gpt-4o"        # Modelo a deployar
+ai_model_version      = "2024-11-20"    # Versão do modelo
+ai_model_sku_capacity = 10              # Milhares de tokens/minuto
+
+# ── Container Apps ───────────────────────────────────────────────────────────
+
+# Deixe vazio para usar a imagem do ACR criado automaticamente:
+# api_container_image = "crlahdev.azurecr.io/live-agent-health:latest"
+
+api_cpu    = 0.5       # vCPUs da API
+api_memory = "1Gi"     # Memória da API
+ui_cpu     = 0.25      # vCPUs da UI
+ui_memory  = "0.5Gi"   # Memória da UI
+
+# ── Tags ─────────────────────────────────────────────────────────────────────
+
+tags = {
+  owner = "seu-nome"
+  team  = "engenharia"
+}

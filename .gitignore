@@ -1,0 +1,58 @@
+# ============================================================================
+# .gitignore — Arquivos que NÃO devem ir para o Git
+# ============================================================================
+
+# --- AI-assisted framework (agents, prompts, skills) -------------------------
+.github/agents/
+.github/prompts/
+.github/skills/
+
+# --- Python -------------------------------------------------------------------
+__pycache__/           # Cache de bytecode Python (gerado automaticamente)
+*.py[cod]              # Arquivos compilados (.pyc, .pyo, .pyd)
+*.egg-info/            # Metadados de pacotes instalados em modo editable
+dist/                  # Pacotes buildados
+build/                 # Artefatos de build
+
+# --- Ambiente Virtual ---------------------------------------------------------
+# NUNCA commite o .venv — ele contém TODAS as dependências instaladas
+# e é específico do seu sistema operacional. Cada dev recria o seu.
+.venv/
+venv/
+env/
+
+# --- Variáveis de Ambiente ----------------------------------------------------
+# NUNCA commite o .env — ele contém credenciais (API keys, senhas).
+# Use .env.example como template (este SIM é commitado).
+.env
+
+# --- IDE / Editor -------------------------------------------------------------
+.vscode/settings.json  # Configs pessoais do VS Code
+.idea/                 # JetBrains (PyCharm, IntelliJ)
+*.swp                  # Vim swap files
+*.swo
+
+# --- Dados --------------------------------------------------------------------
+# Arquivos de banco e dados gerados (podem conter dados sensíveis)
+data/*.db              # Banco SQLite
+data/*.json            # Dados JSON (gerados em runtime)
+!data/.gitkeep         # Mantém a pasta data/ no Git (mesmo vazia)
+
+# --- OS -----------------------------------------------------------------------
+.DS_Store              # macOS
+Thumbs.db              # Windows
+Desktop.ini            # Windows
+
+# --- Testes / Cobertura -------------------------------------------------------
+.pytest_cache/         # Cache do pytest
+htmlcov/               # Relatório HTML de cobertura
+.coverage              # Dados de cobertura do pytest-cov
+
+# --- Terraform ----------------------------------------------------------------
+# State pode conter secrets; tfvars contém valores específicos do ambiente.
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+infra/terraform.tfvars
+crash.log

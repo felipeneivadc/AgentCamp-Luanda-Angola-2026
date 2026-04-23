@@ -1,0 +1,101 @@
+[
+  {
+    "id": "A001",
+    "patient_id": "P001",
+    "symptoms": [
+      "dor de cabeça intensa",
+      "visão turva",
+      "náusea"
+    ],
+    "duration": "3 horas",
+    "intensity": 8,
+    "vital_signs": {
+      "blood_pressure": "180/110",
+      "heart_rate": 92,
+      "temperature": 36.5
+    },
+    "urgency": "alta",
+    "recommendation": "Procurar pronto-socorro imediatamente — possível crise hipertensiva",
+    "created_at": "2026-04-18T08:30:00"
+  },
+  {
+    "id": "A002",
+    "patient_id": "P002",
+    "symptoms": [
+      "formigamento nos pés",
+      "sede excessiva",
+      "cansaço"
+    ],
+    "duration": "2 semanas",
+    "intensity": 4,
+    "vital_signs": {
+      "blood_pressure": "140/85",
+      "heart_rate": 78,
+      "temperature": 36.7,
+      "glucose": 285
+    },
+    "urgency": "média",
+    "recommendation": "Agendar consulta com endocrinologista esta semana — glicemia possivelmente descompensada",
+    "created_at": "2026-04-19T10:00:00"
+  },
+  {
+    "id": "A003",
+    "patient_id": "P003",
+    "symptoms": [
+      "dor de garganta",
+      "coriza",
+      "espirros"
+    ],
+    "duration": "2 dias",
+    "intensity": 3,
+    "vital_signs": {
+      "blood_pressure": "115/75",
+      "heart_rate": 72,
+      "temperature": 37.2
+    },
+    "urgency": "baixa",
+    "recommendation": "Repouso, hidratação e medicação sintomática. Procurar atendimento se febre persistir por mais de 3 dias",
+    "created_at": "2026-04-20T14:15:00"
+  },
+  {
+    "id": "A004",
+    "patient_id": "P004",
+    "symptoms": [
+      "falta de ar intensa",
+      "dor no peito",
+      "tontura",
+      "lábios arroxeados"
+    ],
+    "duration": "30 minutos",
+    "intensity": 9,
+    "vital_signs": {
+      "blood_pressure": "160/100",
+      "heart_rate": 120,
+      "temperature": 36.3,
+      "oxygen_saturation": 88
+    },
+    "urgency": "emergência",
+    "recommendation": "Ligar 192 (SAMU) imediatamente — sinais de descompensação cardiorrespiratória",
+    "created_at": "2026-04-21T07:45:00"
+  },
+  {
+    "id": "A005",
+    "patient_id": "P005",
+    "symptoms": [
+      "chiado no peito",
+      "tosse seca",
+      "dificuldade para respirar ao deitar"
+    ],
+    "duration": "1 dia",
+    "intensity": 5,
+    "vital_signs": {
+      "blood_pressure": "120/80",
+      "heart_rate": 88,
+      "temperature": 36.6,
+      "oxygen_saturation": 94
+    },
+    "urgency": "média",
+    "recommendation": "Usar medicação de resgate e agendar consulta com pneumologista em até 48h",
+    "created_at": "2026-04-21T19:30:00"
+  }
+]

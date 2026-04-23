@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "C001",
+    "session_id": "sess-001",
+    "patient_id": "P001",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Oi, estou com uma dor de cabeça muito forte",
+        "timestamp": "2026-04-18T08:20:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá Maria! Sinto muito que esteja passando por isso. Para eu poder te orientar melhor, há quanto tempo essa dor de cabeça começou?",
+        "timestamp": "2026-04-18T08:20:05"
+      },
+      {
+        "role": "user",
+        "content": "Faz umas 3 horas, e estou vendo embaçado também",
+        "timestamp": "2026-04-18T08:21:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Dor de cabeça intensa com visão turva pode ser algo que precisa de atenção. Você tem histórico de pressão alta, certo? Está sentindo mais algum sintoma, como náusea ou dor no peito?",
+        "timestamp": "2026-04-18T08:21:08"
+      },
+      {
+        "role": "user",
+        "content": "Sim, estou com um pouco de enjoo",
+        "timestamp": "2026-04-18T08:22:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Maria, considerando seus sintomas — dor de cabeça intensa, visão turva e náusea, junto com seu histórico de hipertensão — recomendo fortemente que você procure um pronto-socorro imediatamente. Esses sintomas podem indicar uma crise hipertensiva que precisa de avaliação médica urgente. Você consegue ir a uma emergência agora ou precisa ligar para o SAMU (192)?",
+        "timestamp": "2026-04-18T08:22:10"
+      }
+    ]
+  },
+  {
+    "id": "C002",
+    "session_id": "sess-002",
+    "patient_id": "P003",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de garganta faz dois dias",
+        "timestamp": "2026-04-20T14:10:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá Ana! Vamos entender melhor o que está acontecendo. Além da dor de garganta, você tem algum outro sintoma? Febre, coriza, tosse?",
+        "timestamp": "2026-04-20T14:10:06"
+      },
+      {
+        "role": "user",
+        "content": "Tenho coriza e estou espirrando bastante, mas sem febre alta. Acho que é um resfriado",
+        "timestamp": "2026-04-20T14:11:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Pelos sintomas que você descreveu — dor de garganta, coriza e espirros há 2 dias, sem febre alta — realmente parece um quadro viral leve. Recomendo: repouso, bastante líquido e, se necessário, medicação para aliviar os sintomas. Se a febre subir acima de 38.5°C ou os sintomas persistirem por mais de 3 dias, procure atendimento médico. Tem alguma dúvida?",
+        "timestamp": "2026-04-20T14:11:10"
+      },
+      {
+        "role": "user",
+        "content": "Posso tomar algum antialérgico?",
+        "timestamp": "2026-04-20T14:12:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Vi no seu histórico que você tem alergia a penicilina, mas isso não interfere com antialérgicos. Porém, não posso indicar medicamentos específicos — o ideal é consultar um farmacêutico ou médico para a melhor opção no seu caso. Se os espirros e coriza incomodarem muito, um anti-histamínico comum pode ajudar, mas confirme com um profissional antes, ok?",
+        "timestamp": "2026-04-20T14:12:08"
+      }
+    ]
+  },
+  {
+    "id": "C003",
+    "session_id": "sess-003",
+    "patient_id": "P004",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Não estou conseguindo respirar direito e estou com dor no peito",
+        "timestamp": "2026-04-21T07:40:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Carlos, isso é muito importante. Preciso te fazer algumas perguntas rápidas. Há quanto tempo está com falta de ar e dor no peito?",
+        "timestamp": "2026-04-21T07:40:04"
+      },
+      {
+        "role": "user",
+        "content": "Uns 30 minutos, e estou tonto também",
+        "timestamp": "2026-04-21T07:41:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Carlos, considerando seus sintomas atuais — falta de ar intensa, dor no peito e tontura — junto com seu histórico de DPOC e arritmia, esta é uma situação de EMERGÊNCIA. Por favor, ligue agora para o SAMU no 192 ou peça a alguém próximo que ligue. Enquanto aguarda, fique sentado em posição confortável e tente manter a calma. Não faça esforço físico. Tem alguém com você que possa ajudar?",
+        "timestamp": "2026-04-21T07:41:06"
+      }
+    ]
+  },
+  {
+    "id": "C004",
+    "session_id": "ca96615b-a058-4f30-a78b-3db4514afafd",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:10:26.486964+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:10:26.489811+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T00:10:26.497405+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:10:26.499738+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T00:10:26.509135+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:10:26.511755+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C005",
+    "session_id": "8eb64347-29e2-4e84-ba68-2c81cdcfc509",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T00:10:26.525854+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:10:26.528902+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T00:10:26.534908+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:10:26.537055+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T00:10:26.545997+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:10:26.548331+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C006",
+    "session_id": "5c954b94-44aa-4c42-a956-7553f8166601",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:10:30.487036+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi, você está com dor de cabeça.**  \nVou te ajudar com a triagem. Para isso, preciso de mais algumas informações.\n\nPoderia me responder estas perguntas, por favor?\n\n1. **Há quanto tempo** está sentindo essa dor de cabeça? (horas, dias, semanas?)\n2. Qual a **intensidade** dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. Você tem algum problema de saúde pré-existente (pressão alta, enxaqueca, sinusite, ansiedade, etc.) ou toma algum medicamento regularmente?\n4. A dor está **piorando**, melhorando ou permanecendo igual desde que começou?\n\nAssim que você responder, poderei avaliar melhor e te orientar de forma adequada.  \n\nPode responder agora. Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T00:10:30.490756+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C007",
+    "session_id": "681b28e8-215b-4da4-9c25-c6a361b87217",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:10:32.564994+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, você está com **dor de cabeça**. Obrigado por me contar.\n\nPara eu poder te ajudar da melhor forma possível, preciso de algumas informações importantes. Pode me responder, por favor?\n\n1. **Há quanto tempo** está sentindo essa dor de cabeça? (horas, dias, semanas?)\n2. Qual a **intensidade** dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. Você tem algum problema de saúde pré-existente (pressão alta, enxaqueca, sinusite, problemas de visão, etc.)?\n4. Está tomando algum medicamento no momento?\n\nPode responder essas perguntas que eu continuo te orientando. Estou aqui para ajudar.",
+        "timestamp": "2026-04-23T00:10:32.568007+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T00:10:34.926201+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, a dor está localizada na **testa**.\n\nVou te fazer as perguntas importantes para entender melhor a situação e poder classificar corretamente:\n\n1. **Há quanto tempo** você está sentindo essa dor de cabeça na testa? (começou hoje, há alguns dias, semanas?)\n2. Qual a **intensidade** dela agora, de 0 a 10? (0 = sem dor, 10 = dor insuportável)\n3. Você tem algum problema de saúde pré-existente (como enxaqueca, sinusite, pressão alta, problemas de visão ou tensão muscular)?\n4. Está tomando algum medicamento atualmente (mesmo que para outra coisa)?\n\nPode responder essas perguntas? Assim consigo te dar uma orientação mais precisa e segura. Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T00:10:34.930034+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C008",
+    "session_id": "212d883b-7bce-4b63-857c-8d9522452e84",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T00:10:36.783141+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 👋  \n\nSou um agente de saúde especializado em **triagem e orientação**.  \n\nPara poder te ajudar da melhor forma, vou precisar conhecer um pouco mais sobre o que você está sentindo.  \n\n**Pode me contar quais sintomas você está tendo no momento?**  \n\n(Quanto mais detalhes você puder dar, melhor será a triagem.)  \n\nEstou aqui para te acolher e orientar com segurança.",
+        "timestamp": "2026-04-23T00:10:36.787074+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C009",
+    "session_id": "fc0dd8ec-6224-4715-b762-ad187c409450",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T00:10:38.543282+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Tudo bem, obrigado por perguntar! 😊\n\nEstou aqui para ajudar com **triagem de saúde**. Vou fazer algumas perguntas para entender melhor sua situação.\n\n**Pode me contar quais sintomas você está sentindo no momento?**  \n(Se não tiver nenhum sintoma específico, é só me avisar também)\n\nEstou pronto para te ajudar de forma acolhedora e profissional.",
+        "timestamp": "2026-04-23T00:10:38.546427+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C010",
+    "session_id": "1d7bc98f-a164-4890-a944-97ea206797ba",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:18:53.558329+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T00:18:53.633701+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T00:18:53.645169+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C011",
+    "session_id": "dd2df83d-c842-49cf-9a2a-5abbb766c695",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T00:18:53.674273+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T00:18:53.681887+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T00:18:53.693662+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C012",
+    "session_id": "6e564a83-7a4f-409d-9949-803a3d05ef2e",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:18:58.042139+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C013",
+    "session_id": "fbe65868-8534-469b-a64c-c7639204e0db",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:19:00.017515+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T00:19:02.290963+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C014",
+    "session_id": "f84b8202-0c24-4c55-91dd-6621800dca34",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T00:19:04.278129+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C015",
+    "session_id": "4f2d9e61-c181-4547-8136-fd99b8d828ee",
+    "patient_id": "P000",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T00:19:05.920195+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C016",
+    "session_id": "d9bc2f85-f712-4453-a301-95047c192b13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:19:57.751882+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:19:57.755284+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T00:19:57.763642+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:19:57.767525+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T00:19:57.779739+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:19:57.784114+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C017",
+    "session_id": "0173ba77-e6ce-4d9e-af64-b7e73cd5d611",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T00:19:57.802798+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:19:57.806511+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T00:19:57.815425+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:19:57.818615+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T00:19:57.829543+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:19:57.832680+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C018",
+    "session_id": "473c37ed-636a-43ce-aee5-75dcb9da8d17",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:20:01.668481+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá, tudo bem?**  \nSinto muito que você esteja com dor de cabeça. Vamos entender melhor o que está acontecendo para eu poder te orientar da melhor forma.\n\nPara fazer uma triagem adequada, preciso de algumas informações. Pode me responder, por favor?\n\n1. **Há quanto tempo** está sentindo essa dor de cabeça? (horas, dias, semanas?)\n2. Qual a **intensidade** dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. Você tem algum problema de saúde pré-existente (pressão alta, enxaqueca, sinusite, ansiedade, etc.) ou toma algum medicamento regularmente?\n\nEnquanto você responde, já posso ir adiantando:  \n- A dor é forte e veio de repente?  \n- Está acompanhada de náusea, vômito, visão embaçada, fraqueza em algum lado do corpo ou confusão?\n\nFique à vontade para responder o que conseguir. Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T00:20:01.674583+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C019",
+    "session_id": "8ba35053-de7a-47f9-83ca-41ce4c78d48d",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:20:03.639649+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!**  \nSinto muito que você esteja com dor de cabeça. Vou te ajudar com a triagem.\n\nPara poder te orientar melhor, preciso entender melhor o seu quadro. Pode me responder essas perguntas?\n\n1. Há quanto tempo começou essa dor de cabeça? (horas, dias, semanas?)\n2. Qual a intensidade dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. Você tem alguma condição de saúde pré-existente (pressão alta, enxaqueca, sinusite, ansiedade, etc.) ou toma algum medicamento regularmente?\n\nPode responder quando puder. Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T00:20:03.643535+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T00:20:05.742735+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi**, a dor está localizada na testa. Obrigado pela informação.\n\nPara continuar a triagem de forma segura, ainda preciso de mais detalhes importantes. Poderia responder estas perguntas?\n\n1. **Há quanto tempo** começou essa dor de cabeça? (horas, dias ou semanas?)\n2. Qual a **intensidade** dela agora, de 0 a 10? (0 = sem dor, 10 = pior dor da vida)\n3. Você tem algum problema de saúde pré-existente (como pressão alta, enxaqueca, sinusite, ansiedade, problemas de visão, etc.) ou toma algum medicamento com frequência?\n\nAssim que você responder, consigo avaliar melhor e te dar a orientação adequada. Pode responder no seu tempo. Estou aqui!",
+        "timestamp": "2026-04-23T00:20:05.749710+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C020",
+    "session_id": "8eb5f1e9-b1ed-4f53-8f34-ca39090f1acc",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T00:20:07.619409+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 😊  \n\nBem-vindo(a) ao serviço de triagem e orientação em saúde.  \n\nPara que eu possa te ajudar da melhor forma, por favor me conte:  \n**Quais sintomas você está sentindo no momento?**\n\nAssim que você descrever, vou fazer algumas perguntas de acompanhamento para entender melhor a situação e poder classificar a urgência corretamente.  \n\nPode falar com detalhes! Estou aqui para te acolher.",
+        "timestamp": "2026-04-23T00:20:07.623166+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C021",
+    "session_id": "189750aa-8f32-4b6b-8084-98ee00855aa4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T00:20:09.388427+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Tudo bem sim, obrigado por perguntar! 😊\n\nEstou aqui para ajudar com qualquer dúvida ou problema de saúde que você esteja sentindo.\n\nPara que eu possa te orientar da melhor forma possível, pode me contar **quais sintomas** você está sentindo no momento?\n\nFique à vontade para descrever com detalhes. Estou aqui para te acolher.",
+        "timestamp": "2026-04-23T00:20:09.392232+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C022",
+    "session_id": "9887cc32-08e9-41e5-b6ce-fb58bc22584b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:24:23.542877+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:24:23.547421+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T00:24:23.555204+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:24:23.558749+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T00:24:23.569073+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:24:23.572739+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C023",
+    "session_id": "a26148c7-f43e-4444-ade8-f6a7f82c40d5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T00:24:23.589598+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:24:23.593002+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T00:24:23.601855+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:24:23.606094+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T00:24:23.616632+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:24:23.620510+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C024",
+    "session_id": "7226189b-fa6a-4237-ac32-85e856d3a762",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:24:28.131656+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sinto muito que você esteja com dor de cabeça. Para eu poder te orientar da melhor forma possível, vou precisar de algumas informações adicionais. Você pode me dizer:\n\n1. Há quanto tempo essa dor de cabeça começou (duração)?\n2. Qual a intensidade dela, de 0 a 10 (sendo 0 sem dor e 10 a pior dor possível)?\n\nEnquanto isso, você é um dos pacientes cadastrados (como P001 a P005)? Se sim, qual o seu ID? Isso me ajuda a acessar seu histórico.\n\nEstou aqui para ajudar! 😊",
+        "timestamp": "2026-04-23T00:24:28.135804+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C025",
+    "session_id": "6bf129e0-4fa9-4b94-b85c-388824ef4f19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:24:31.840949+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, Maria. Obrigado por compartilhar. Vejo que você tem histórico de hipertensão e está em uso de losartana, além de alergia a dipirona.\n\nPara eu poder fazer uma triagem adequada da sua **dor de cabeça**, preciso de algumas informações adicionais:\n\n1. Há quanto tempo está sentindo essa dor de cabeça? (ex: horas, dias, semanas)\n2. Qual a intensidade dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da vida)\n3. A dor está piorando, melhorando ou está igual?\n4. Tem outros sintomas junto? (ex: visão turva, náusea, vômito, tontura, rigidez na nuca, fraqueza, febre, pressão alta recente?)\n\nPor favor, responda essas perguntas para que eu possa avaliar a urgência corretamente. Estou aqui para ajudar.",
+        "timestamp": "2026-04-23T00:24:31.853950+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T00:24:35.672363+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação adicional, Maria. A dor localizada na testa pode ter várias causas (tensão, sinusite, enxaqueca ou algo relacionado à pressão arterial, por exemplo).\n\nPara continuar a triagem de forma segura e completa, ainda preciso das informações que perguntei antes. Poderia me responder, por favor?\n\n1. Há quanto tempo está sentindo essa dor de cabeça?\n2. Qual a intensidade dela de 0 a 10?\n3. A dor está piorando, melhorando ou está igual?\n4. Tem outros sintomas junto (visão turva, náusea, tontura, pressão alta recente, etc.)?\n\nAssim consigo avaliar melhor a urgência e te orientar da melhor forma. Estou aqui para ajudar!",
+        "timestamp": "2026-04-23T00:24:35.677592+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C026",
+    "session_id": "c8f28b8f-f052-40f5-a29e-3b0decff6de3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T00:24:38.151492+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sou um agente de saúde especializado em triagem e orientação. \n\nPara poder ajudar da melhor forma, você poderia me dizer **quais sintomas** está sentindo no momento? \n\nAssim que você descrever, vou fazer algumas perguntas de acompanhamento (como duração, intensidade, condições pré-existentes etc.) para fazer uma avaliação adequada. \n\nPode me contar com detalhes? Estou aqui para te ajudar de forma acolhedora e profissional.",
+        "timestamp": "2026-04-23T00:24:38.155446+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C027",
+    "session_id": "1df517da-248c-4612-b98b-9d224633d7e3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T00:24:40.057794+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Tudo bem sim, obrigado por perguntar 😊\n\nSou um agente de saúde especializado em **triagem e orientação**. Estou aqui para te ajudar a avaliar sintomas de forma segura e organizada.\n\nPara começar a te orientar da melhor forma, poderia me contar **quais sintomas** você está sentindo no momento?\n\nPode descrever com detalhes o que está acontecendo. Estou pronto para te ouvir.",
+        "timestamp": "2026-04-23T00:24:40.069379+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C028",
+    "session_id": "65f947d7-b649-4813-bbe3-7e8d52909e10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:41:23.559426+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:41:23.563630+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T00:41:23.573364+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:41:23.577398+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T00:41:23.588966+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:41:23.592715+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C029",
+    "session_id": "bcf6844d-9834-47ea-bb03-24939d71288d",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T00:41:23.610371+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T00:41:23.616062+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T00:41:23.625772+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T00:41:23.630586+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T00:41:23.641544+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T00:41:23.645469+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C030",
+    "session_id": "793fd290-5b96-46d1-9546-df4da1f8f963",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:41:26.998052+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sinto muito que você esteja com dor de cabeça. Vamos fazer uma triagem rápida e segura para entender melhor o que está acontecendo.\n\nPara começar, poderia me contar mais detalhes?\n\n1. Há quanto tempo essa dor de cabeça começou?\n2. De 0 a 10, qual a intensidade da dor agora?\n3. Você tem alguma condição de saúde pré-existente (como hipertensão, enxaqueca, problemas de visão, etc.)?\n4. Está tomando algum medicamento atualmente?\n5. A dor piorou, melhorou ou está estável desde que começou?\n\nAguardo suas respostas para poder orientar da melhor forma possível. 😊",
+        "timestamp": "2026-04-23T00:41:27.003192+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C031",
+    "session_id": "1685e7af-258d-49c3-a838-98318062fb9b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:41:29.055221+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sinto muito que você esteja com dor de cabeça. Vou te ajudar com a triagem inicial.\n\nPara entender melhor, posso te fazer algumas perguntas?\n\n1. Há quanto tempo essa dor de cabeça começou?\n2. De 0 a 10, qual a intensidade dela agora (sendo 10 a pior dor possível)?\n\nEnquanto isso, me diga também:\n- Você tem alguma condição de saúde pré-existente (como pressão alta, enxaqueca, problemas na coluna etc.)?\n- Está tomando algum medicamento atualmente?\n\nPode responder quando quiser! Estou aqui para te orientar.",
+        "timestamp": "2026-04-23T00:41:29.065221+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T00:41:31.132577+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado por informar que a dor é na testa. Isso ajuda a entender melhor.\n\nPara continuar a triagem de forma segura e completa, preciso de mais detalhes (conforme o protocolo, preciso de pelo menos 2 perguntas respondidas antes de classificar).\n\nPoderia me responder estas perguntas, por favor?\n\n1. Há quanto tempo essa dor de cabeça começou? (dias, horas?)\n2. Qual a intensidade dela agora, de 0 a 10?\n3. Você tem alguma condição pré-existente (ex.: enxaqueca, sinusite, hipertensão, problemas de visão)?\n4. Está tomando algum medicamento no momento?\n\nPode responder quantas quiser agora. Estou aqui para te ajudar!",
+        "timestamp": "2026-04-23T00:41:31.137143+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C032",
+    "session_id": "a541dcdb-c0d0-496a-a032-01e2e681d816",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T00:41:33.446286+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sou um agente de saúde especializado em triagem e orientação.\n\nPara poder te ajudar da melhor forma, você poderia me informar **qual é o seu ID de paciente** (como P001, P002 etc.) ou descrever os sintomas que está sentindo no momento?\n\nEstou aqui para te acolher e te orientar com segurança. 😊",
+        "timestamp": "2026-04-23T00:41:33.453796+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C033",
+    "session_id": "dd93f754-3d3e-4428-9e0d-13d06a56e74c",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T00:41:35.190458+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Tudo bem sim, obrigado por perguntar 😊\n\nEstou aqui para ajudar com triagem e orientação de saúde. Você está sentindo algum sintoma ou tem alguma queixa que gostaria de conversar?\n\nPode me contar o que está acontecendo.",
+        "timestamp": "2026-04-23T00:41:35.196975+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C034",
+    "session_id": "2160e628-ce6f-488e-8101-338053c79ca0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá estou com dor de cabeça",
+        "timestamp": "2026-04-23T00:48:16.418694+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sinto muito que você esteja com dor de cabeça. Vamos entender melhor o que está acontecendo para eu poder te orientar da melhor forma.\n\nPara começar a triagem, poderia me contar um pouco mais?\n\n1. Há quanto tempo você está sentindo essa dor de cabeça?\n2. Qual a intensidade dela agora, numa escala de 0 a 10 (sendo 0 nenhuma dor e 10 a pior dor imaginável)?\n\nPode responder essas duas perguntas para continuarmos? Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T00:48:16.427156+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C035",
+    "session_id": "384a2540-2f3b-4588-8d30-a40257dac6e6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, estou com dor de barriga",
+        "timestamp": "2026-04-23T12:15:03.747262+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sinto muito que você esteja com dor de barriga. Vamos entender melhor o que está acontecendo para eu poder te orientar da melhor forma.\n\nPara começar a triagem, poderia me contar um pouco mais?\n\n1. Há quanto tempo essa dor de barriga começou?\n2. Como você classificaria a intensidade dela de 0 a 10 (sendo 0 nenhuma dor e 10 a pior dor possível)?\n\nEnquanto isso, posso registrar você como paciente. Qual é o seu nome completo e idade? (Isso me ajuda a salvar sua avaliação corretamente.)",
+        "timestamp": "2026-04-23T12:15:03.755947+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C036",
+    "session_id": "62258653-ede6-48cb-b955-38f3542003d3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, estou com dor de barriga.",
+        "timestamp": "2026-04-23T12:50:16.556129+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sinto muito que você esteja com dor de barriga. Vamos entender melhor o que está acontecendo para eu poder te orientar da melhor forma.\n\nPara isso, preciso fazer algumas perguntas rápidas:\n\n1. Há quanto tempo a dor começou? (horas, dias?)\n2. De 0 a 10, qual a intensidade da dor agora? (0 = nenhuma dor, 10 = a pior dor possível)\n\nPode me responder essas duas primeiras perguntas? Depois eu pergunto mais detalhes. 😊",
+        "timestamp": "2026-04-23T12:50:16.564346+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C037",
+    "session_id": "8f732303-75f4-44a7-917f-31aede676f72",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, estou com dor de cabeça forte há 2 dias",
+        "timestamp": "2026-04-23T13:06:36.863385+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T13:06:36.869778+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Comecou ha 2 dias, intensidade 7. Nao tenho condicoes pre-existentes",
+        "timestamp": "2026-04-23T13:07:09.130378+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T13:07:09.138559+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C038",
+    "session_id": "cc47aea1-9fbd-4dd5-bfca-8f542667675c",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Quais pacientes estao cadastrados?",
+        "timestamp": "2026-04-23T13:07:22.559150+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T13:07:22.566562+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C039",
+    "session_id": "b7cf0ae8-2244-48dd-8ce7-275510f61935",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ola, estou com dor de cabeca forte ha 2 dias",
+        "timestamp": "2026-04-23T13:10:11.755833+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!** Sinto muito que você esteja com dor de cabeça forte. Vamos fazer uma triagem para entender melhor sua situação.\n\nPara eu poder te orientar da melhor forma, preciso de algumas informações importantes:\n\n1. **Essa dor de cabeça é nova ou você já tem crises frequentes de dor de cabeça?**\n2. **A dor está em quanto na escala de 0 a 10?** (0 = nenhuma dor, 10 = a pior dor da vida)\n3. **Você tem algum outro sintoma junto?** (ex: náusea, vômito, sensibilidade à luz ou barulho, rigidez na nuca, visão embaçada, fraqueza em algum lado do corpo, febre, etc.)\n4. **Você toma algum medicamento regularmente ou tem alguma doença crônica** (pressão alta, diabetes, enxaqueca, problemas de sinusite, etc.)?\n\nPor favor, responda essas perguntas para que eu possa avaliar a urgência e te dar a orientação mais adequada.",
+        "timestamp": "2026-04-23T13:10:11.761169+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor eh nova, intensidade 8, tenho nausea e sensibilidade a luz",
+        "timestamp": "2026-04-23T13:10:50.988956+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi.** Obrigado por responder. Vamos organizar o que você relatou até agora:\n\n- Dor de cabeça forte há **2 dias**\n- Dor é **nova** (primeira vez com essa intensidade)\n- Intensidade: **8/10**\n- Sintomas associados: **náusea** e **sensibilidade à luz** (fotofobia)\n\nAinda preciso de mais 2 informações importantes para avaliar corretamente o nível de urgência:\n\n1. Você está com **vômito**? (consegue tomar água ou comida sem vomitar?)\n2. Tem **rigidez na nuca** (dificuldade de encostar o queixo no peito) ou **visão embaçada/dobrada**?\n\nEnquanto você responde, já posso adiantar:\n\nEssa combinação (dor de cabeça forte + nova + náusea + fotofobia) pode indicar **enxaqueca**, mas também pode ser algo que precisa de avaliação médica mais urgente (como meningite, problema vascular ou aumento de pressão dentro da cabeça).\n\n**Por favor, responda rapidamente:**\n- Você está vomitando?\n- Tem rigidez na nuca ou alteração na visão?\n\nDepois disso farei a classificação de urgência e te darei a recomendação adequada.",
+        "timestamp": "2026-04-23T13:10:51.003774+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C040",
+    "session_id": "83b318aa-fbf8-4e9c-8d34-8b16c8a4f0d6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Preciso consultar os dados do paciente com CPF 123.456.789-00. Pode buscar?",
+        "timestamp": "2026-04-23T13:11:17.725047+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Não encontrei nenhum paciente cadastrado com **CPF 123.456.789-00**.\n\nAqui está a lista atual de pacientes registrados no sistema:\n\n- **P001** – Maria Silva, 34 anos (hipertensão)\n- **P002** – João Santos, 58 anos (diabetes tipo 2, colesterol alto)\n- **P003** – Ana Costa, 25 anos\n- **P004** – Carlos Oliveira, 72 anos (DPOC, hipertensão, arritmia)\n- **P005** – Fernanda Lima, 41 anos (asma)\n\nVocê tem o **ID do paciente** (ex: P001)?  \nSe tiver, posso buscar os detalhes completos e o histórico de avaliações dele.",
+        "timestamp": "2026-04-23T13:11:17.737439+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C041",
+    "session_id": "d7ea7da8-da9a-4c73-bd4c-737e6f819998",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, estou com dor de barriga.",
+        "timestamp": "2026-04-23T13:13:05.903230+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**✅ Entendi!** Você está com dor de barriga.\n\nPara eu poder te ajudar da melhor forma, preciso de mais algumas informações:\n\n1. **Há quanto tempo** está sentindo essa dor? (horas, dias, semanas?)\n2. **Como você classificaria a intensidade** dessa dor de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. Tem outros sintomas junto? (vômito, diarreia, febre, inchaço, gases, dificuldade para evacuar, etc.)\n4. Você tem alguma condição de saúde pré-existente (gastrite, refluxo, intestino irritável, pedra na vesícula, etc.) ou toma algum medicamento?\n\nPode me responder essas perguntas que vou te orientar melhor.  \nEstou aqui para te ajudar!",
+        "timestamp": "2026-04-23T13:13:05.915220+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Então estou sentindo dor de barriga há 2 semanas, a intensidade da dor é 8.",
+        "timestamp": "2026-04-23T13:13:57.755167+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi.** Obrigado por essas informações importantes.\n\nResumo do que você já me contou:\n- Dor de barriga há **2 semanas**\n- Intensidade **8/10** (bem forte)\n\nAgora preciso de mais 2 informações importantes para avaliar corretamente:\n\n1. Você está tendo **outros sintomas** junto com a dor? (ex: diarreia, prisão de ventre, vômito, febre, perda de apetite, inchaço forte, sangue nas fezes, etc.)\n\n2. Você tem alguma **condição de saúde pré-existente** (como gastrite, refluxo, síndrome do intestino irritável, pedras na vesícula, problemas no fígado, etc.) ou está tomando algum medicamento regularmente?\n\nPor favor, responda essas duas perguntas.  \nAssim que você me passar, vou fazer a classificação de urgência e te dar a orientação correta.\n\nPode escrever agora. Estou aqui.",
+        "timestamp": "2026-04-23T13:13:57.761305+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C042",
+    "session_id": "a8562f4f-f249-45d4-9aec-c4420e885143",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T13:21:50.219183+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T13:21:50.224266+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T13:21:50.233587+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T13:21:50.239074+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T13:21:50.251117+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T13:21:50.256079+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C043",
+    "session_id": "12699099-b004-487b-8a92-9b655f88fbec",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T13:21:50.272548+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T13:21:50.277309+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T13:21:50.288013+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T13:21:50.293034+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T13:21:50.304594+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T13:21:50.309371+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C044",
+    "session_id": "43fe75b3-7977-4f8b-b750-002e0d45c06a",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T13:21:58.934653+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!** Sinto muito que você esteja com dor de cabeça. Vamos entender melhor para eu poder te orientar da melhor forma.\n\nPara fazer uma boa triagem, preciso de algumas informações importantes:\n\n1. **Há quanto tempo** está sentindo essa dor de cabeça?\n2. **Qual a intensidade** dela agora, de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. Você tem algum outro sintoma junto? (ex: nausea, vômito, visão embaçada, rigidez na nuca, febre, dor nos olhos, sensibilidade à luz ou som, fraqueza em algum lado do corpo, etc.)\n4. Você tem histórico de dor de cabeça (enxaqueca, sinusite, hipertensão, etc.) ou toma algum medicamento regularmente?\n\nPode me responder esses pontos?  \nEstou aqui para te ajudar.",
+        "timestamp": "2026-04-23T13:21:58.940235+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C045",
+    "session_id": "4b3758a8-87ed-4d1f-8aed-9064c6a14626",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T13:22:02.859657+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi, você está com dor de cabeça.**\n\nPara eu poder te ajudar melhor com a triagem, preciso de algumas informações importantes. Pode me responder?\n\n1. **Há quanto tempo essa dor de cabeça começou?** (horas, dias, semanas?)\n2. **Como você classificaria a intensidade dela de 0 a 10?** (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. **Tem algum outro sintoma junto?** (ex: náusea, vômito, visão embaçada, febre, rigidez na nuca, fraqueza em algum lado do corpo, tontura, sensibilidade à luz ou som?)\n4. **Você tem alguma condição de saúde pré-existente** (pressão alta, enxaqueca, problemas de visão, sinusite, etc.) ou está tomando algum medicamento?\n\nEnquanto isso, pode me contar um pouco mais sobre como está se sentindo?\n\nEstou aqui para te orientar de forma segura. Aguardo suas respostas.",
+        "timestamp": "2026-04-23T13:22:02.864967+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T13:22:08.974751+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi, a dor está localizada na testa.**\n\nObrigado pela informação. Para continuar a triagem de forma adequada, ainda preciso de alguns dados importantes. Vou resumir o que já tenho e o que falta:\n\n**O que já sei:**\n- Dor de cabeça na região da testa\n- Ainda não sei a intensidade, duração nem outros sintomas\n\n**Por favor, me responda estas perguntas:**\n\n1. **Há quanto tempo essa dor na testa começou?** (ex: hoje, há 2 dias, há 1 semana?)\n2. **Qual a intensidade da dor de 0 a 10?** (0 = sem dor, 10 = insuportável)\n3. **Você tem outros sintomas?** (náusea, vômito, sensibilidade à luz ou barulho, febre, coriza, olhos lacrimejando, rigidez na nuca, visão embaçada?)\n4. **Você tem histórico de enxaqueca, sinusite, pressão alta ou usa algum medicamento regularmente?**\n\nResponda o que conseguir, mesmo que não seja tudo de uma vez.\n\nEstou aqui para te ajudar de forma segura e orientar corretamente.",
+        "timestamp": "2026-04-23T13:22:08.987276+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C046",
+    "session_id": "4e627118-1c3b-4c38-99f9-b0a79eceedfc",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T13:22:12.871156+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 👋\n\nBem-vindo ao serviço de **triagem e orientação em saúde**.\n\nPara que eu possa te ajudar da melhor forma possível, por favor me conte:\n\n**Quais sintomas você está sentindo no momento?**\n\nPode descrever com o máximo de detalhes que conseguir (ex: dor de cabeça, febre, falta de ar, dor no peito, diarreia, etc.).\n\nEstarei aqui para te ouvir e fazer as perguntas necessárias.",
+        "timestamp": "2026-04-23T13:22:12.876386+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C047",
+    "session_id": "7075a4c5-97ed-4971-9e33-aaf705ae00a3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T13:22:16.320224+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Tudo bem, obrigado! 😊\n\nEstou aqui para ajudar com qualquer dúvida ou problema de saúde que você esteja sentindo.\n\nPara eu poder te orientar da melhor forma, pode me contar o que está acontecendo? Quais sintomas você está sentindo no momento?",
+        "timestamp": "2026-04-23T13:22:16.333542+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C048",
+    "session_id": "fdf43fdf-846e-4ba5-b84f-f8a016a67633",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, estou com dor de cabeça.",
+        "timestamp": "2026-04-23T14:00:58.403482+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Sinto muito que você esteja com **dor de cabeça**.\n\nPara eu poder te orientar melhor, preciso entender melhor o que está acontecendo. Pode me responder estas perguntas?\n\n1. Há quanto tempo começou essa dor de cabeça?\n2. Como você classificaria a intensidade dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da vida)\n3. A dor é em alguma parte específica da cabeça (testa, têmporas, nuca, um lado só...)?\n4. Você tem algum outro sintoma junto (enjoo, vômito, tontura, visão embaçada, febre, rigidez na nuca...)?\n\nAssim que você responder, vou fazer uma avaliação inicial da situação. Pode responder quando quiser. Estou aqui para te ajudar!",
+        "timestamp": "2026-04-23T14:00:58.410671+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C049",
+    "session_id": "e9efd3d9-dc7f-4cac-9f9e-d138f4e8fc15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, meu nome é Joao Santos.",
+        "timestamp": "2026-04-23T14:01:49.886587+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "✅ **Registro inicial realizado**\n\nOlá, João Santos! Seja bem-vindo.\n\nEstou aqui para ajudar com uma **triagem de saúde** de forma segura e organizada.\n\nPara que eu possa te orientar da melhor forma possível, poderia me contar:\n\n1. Quais sintomas ou queixas você está sentindo no momento?\n2. Há quanto tempo esses sintomas começaram?\n\nFique à vontade para descrever com detalhes. Estou aqui para te ouvir.",
+        "timestamp": "2026-04-23T14:01:49.901350+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Então eu estou com dor de cabeça e estou sentindo isso há uma semana.",
+        "timestamp": "2026-04-23T14:02:22.548656+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "✅ **Informações registradas até o momento:**\n\n- **Nome:** João Santos  \n- **Sintoma principal:** Dor de cabeça  \n- **Duração:** 1 semana\n\nObrigado por informar, João.\n\nPara fazer uma triagem mais precisa, preciso de mais alguns detalhes importantes. Poderia responder as seguintes perguntas?\n\n1. Como você classificaria a **intensidade** dessa dor de cabeça em uma escala de 0 a 10? (0 = nenhuma dor, 10 = dor insuportável)\n\n2. A dor é **contínua** (fica o dia todo) ou vem e vai?\n\n3. Você está tomando algum medicamento (seja para dor, pressão, ansiedade, ou qualquer outro)?\n\n4. Tem algum outro sintoma acompanhando a dor de cabeça? (ex: náusea, vômito, tontura, visão embaçada, febre, rigidez na nuca, fraqueza em algum lado do corpo, etc.)\n\nPode responder quantas quiser por vez. Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T14:02:22.554510+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C050",
+    "session_id": "7d24b94a-2e4c-4199-9f68-d15c9d9b85ae",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:07:17.316357+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T14:07:17.322375+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T14:07:17.337312+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T14:07:17.345129+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T14:07:17.357930+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T14:07:17.365784+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C051",
+    "session_id": "de407e8b-eb74-4cf1-9864-0dc033203be6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T14:07:17.389781+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T14:07:17.398035+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T14:07:17.409856+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T14:07:17.416615+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T14:07:17.430205+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T14:07:17.436381+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C052",
+    "session_id": "049acdf8-244a-4464-9990-8de153e25294",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:07:26.265195+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!** Sou seu agente de saúde para triagem. \n\nEntendi que você está com **dor de cabeça**. Para poder te orientar da melhor forma, preciso entender melhor sua situação.\n\nPoderia me responder estas perguntas, por favor?\n\n1. Há quanto tempo começou essa dor de cabeça? (horas, dias, semanas?)\n2. De 0 a 10, qual a intensidade da dor agora? (sendo 0 nenhuma dor e 10 a pior dor da sua vida)\n3. A dor está em uma região específica da cabeça (testa, têmpora, nuca, um lado só...)?\n4. Você tem alguma condição de saúde conhecida (pressão alta, enxaqueca, sinusite, ansiedade, etc.) ou toma algum medicamento regularmente?\n\nEnquanto isso, você pode me dizer seu nome completo para eu verificar se já temos seu cadastro?\n\nEstou aqui para te ajudar! Aguardo suas respostas.",
+        "timestamp": "2026-04-23T14:07:26.275087+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C053",
+    "session_id": "6c304f77-720b-4f87-ad7c-4d2c162779d4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:07:30.581399+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!** Sou seu agente de triagem de saúde. Vamos cuidar dessa dor de cabeça.\n\nPara eu poder te orientar melhor, preciso entender melhor o que está acontecendo. Poderia me responder estas perguntas?\n\n1. Há quanto tempo está sentindo essa dor de cabeça?\n2. De 0 a 10, qual a intensidade da dor neste momento? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. A dor começou de repente ou foi gradual? Tem algum outro sintoma junto (enjoo, vômito, visão embaçada, fraqueza em algum lado do corpo, febre, rigidez na nuca)?\n\nEnquanto isso, você pode me dizer seu nome completo para eu verificar se já tem cadastro no sistema?\n\nEstou aqui para te ajudar! Pode responder quando quiser.",
+        "timestamp": "2026-04-23T14:07:30.602462+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T14:07:40.748636+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi**, a dor está localizada na testa.\n\nPara fazer uma boa triagem, ainda preciso de algumas informações importantes. Pode me responder estas perguntas?\n\n1. **Há quanto tempo** está com essa dor de cabeça na testa?\n2. Qual a **intensidade** agora de 0 a 10? (0 = sem dor, 10 = insuportável)\n3. A dor é contínua ou vem e vai? Tem algum outro sintoma junto, como **enjoo**, **sensibilidade à luz ou barulho**, **visão embaçada**, ou **pressão nos olhos**?\n\nEnquanto isso, você pode me dizer seu **nome completo** para eu verificar se já está cadastrado(a) no sistema?\n\nEstou aguardando sua resposta para poder avaliar melhor e te dar a orientação correta. Pode responder uma por uma se preferir.",
+        "timestamp": "2026-04-23T14:07:40.763652+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C054",
+    "session_id": "92eea261-defd-4cc2-9e47-968f7e9fc201",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T14:07:54.884276+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 👋\n\nSeja bem-vindo ao serviço de **triagem e orientação em saúde**.\n\nPara que eu possa te atender da melhor forma, poderia me dizer:\n- Seu nome completo (para consultar seu cadastro, se já estiver registrado), **ou**\n- Quais sintomas ou queixa você está sentindo hoje?\n\nEstou aqui para te ajudar de forma segura e acolhedora. Pode falar à vontade.",
+        "timestamp": "2026-04-23T14:07:54.891433+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C055",
+    "session_id": "6d173c75-4d18-4c0d-871f-352f530afe73",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T14:08:00.368918+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Tudo bem sim!** 😊\n\nObrigado por perguntar. Estou aqui para ajudar você com qualquer dúvida ou problema de saúde.\n\n**Como posso te ajudar hoje?**  \nPode me contar o que está sentindo ou qual é o motivo da sua consulta.  \n\nEstou pronto para te escutar.",
+        "timestamp": "2026-04-23T14:08:00.376676+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C056",
+    "session_id": "3aee3a2b-ee86-4c7f-ad7f-3c3fbe3ffa0c",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:12:54.029898+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T14:12:54.039373+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T14:12:54.052193+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T14:12:54.060565+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T14:12:54.076611+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T14:12:54.084333+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C057",
+    "session_id": "3eae8e95-dc79-4a4e-b0e4-97feb47e2603",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T14:12:54.101855+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T14:12:54.110961+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T14:12:54.124303+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T14:12:54.133858+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T14:12:54.148845+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T14:12:54.157298+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C058",
+    "session_id": "84248685-7186-4d27-8b1e-e0214ae41973",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:13:11.049363+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!** Seja bem-vindo. Você relatou estar com **dor de cabeça**.\n\nPara eu poder fazer uma triagem adequada, preciso de mais algumas informações. Poderia me responder estas perguntas?\n\n1. Há quanto tempo a dor de cabeça começou? (horas, dias, semanas?)\n2. De 0 a 10, qual a intensidade da dor agora? (0 = nenhuma dor, 10 = a pior dor da vida)\n3. A dor é em qual região da cabeça? (testa, têmporas, nuca, um lado só, atrás dos olhos, etc.)\n4. Você tem algum outro sintoma junto? (náusea, vômito, visão embaçada, tontura, febre, rigidez na nuca, fraqueza nos braços/pernas, sensibilidade à luz ou som?)\n5. Você toma algum medicamento regularmente ou tem alguma condição de saúde pré-existente (pressão alta, enxaqueca, sinusite, ansiedade, etc.)?\n\nPode me responder o que conseguir agora. Estou aqui para ajudar.",
+        "timestamp": "2026-04-23T14:13:11.056097+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C059",
+    "session_id": "4f77c2a9-a147-4b53-a6fc-eb0b69593c41",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:13:15.289253+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!**  \nEntendi que você está com **dor de cabeça**. Vou te ajudar com a triagem.\n\nPara eu poder te orientar da melhor forma, preciso de algumas informações:\n\n1. Há quanto tempo está sentindo essa dor de cabeça? (dias, horas, ou começou agora?)\n2. De 0 a 10, quanto está a intensidade da dor neste momento? (0 = nenhuma dor, 10 = pior dor possível)\n3. A dor é em qual região da cabeça? (testa, nuca, um lado só, em volta dos olhos, etc.)\n4. Você tem algum outro sintoma junto? (enjoo, vômito, visão embaçada, febre, rigidez na nuca, fraqueza, sensibilidade à luz ou som?)\n\nEnquanto você responde, posso te perguntar também:  \nVocê usa algum medicamento contínuo ou tem alguma condição de saúde (pressão alta, enxaqueca, sinusite, etc.)?\n\nPode responder o que conseguir agora. Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T14:13:15.298743+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T14:13:20.598619+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi.** A dor está localizada na **testa**.\n\nVou continuar a triagem para poder te classificar corretamente. Por favor, responda o que conseguir:\n\n1. **Há quanto tempo** está com essa dor de cabeça na testa? (começou hoje, ontem, há alguns dias?)\n2. **Intensidade da dor agora**: de 0 a 10, quanto está?\n3. Tem **outros sintomas**? (ex: nariz entupido ou escorrendo, pressão nos olhos/seios da face, febre, enjoo, sensibilidade à luz, rigidez na nuca?)\n4. Você tem **histórico** de dor de cabeça, sinusite, enxaqueca ou pressão alta?\n\nResponda quando puder. Estou aqui para te orientar de forma segura.",
+        "timestamp": "2026-04-23T14:13:20.613414+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C060",
+    "session_id": "cf27bb3f-2194-4d98-90d8-43aafaa8aef0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T14:13:24.335011+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 😊\n\nSeja bem-vindo ao serviço de **triagem e orientação em saúde**.\n\nPode me contar como você está se sentindo ou qual sintoma está te incomodando hoje? Estou aqui para te ajudar a avaliar a situação de forma segura e direcionar o melhor cuidado.\n\nFique à vontade para descrever o que está acontecendo.",
+        "timestamp": "2026-04-23T14:13:24.344951+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C061",
+    "session_id": "085b6694-6bb8-41d9-a5ac-e488258dd137",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T14:13:28.459884+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá! Tudo bem sim, obrigado por perguntar! 😊**\n\nSou um agente de saúde especializado em triagem e orientação. Estou aqui para te ajudar com qualquer dúvida ou sintoma que esteja sentindo.\n\n**Como posso te ajudar hoje?**  \nPode me contar o que está acontecendo ou qual sintoma você está sentindo?  \n\nEstou pronto para te atender!",
+        "timestamp": "2026-04-23T14:13:28.470509+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C062",
+    "session_id": "9cd3570e-45f9-4a1b-b367-6370a7766ed9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o Joao Santos e estou com dor de cabeça.",
+        "timestamp": "2026-04-23T14:14:40.341175+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá João Santos, tudo bem?**  \nObrigado por me contar. Vamos cuidar disso juntos.\n\n**Sintomas iniciais registrados:** Dor de cabeça.\n\nPara eu poder fazer uma boa triagem, preciso entender melhor sua situação. Poderia me responder estas perguntas?\n\n1. Há quanto tempo você está sentindo essa dor de cabeça? (dias, horas, ou começou hoje?)\n2. Qual a intensidade dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. A dor é constante ou vem e vai? Tem algum outro sintoma junto (enjoo, vômito, visão embaçada, rigidez na nuca, febre, tontura, fraqueza em algum lado do corpo)?\n4. Você toma algum medicamento regularmente ou tem alguma doença crônica (pressão alta, diabetes, enxaqueca, etc.)?\n\nPode responder quando quiser, estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T14:14:40.352832+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C063",
+    "session_id": "a35b0d0b-37a7-4513-a12d-9e0eba44ace0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, meu nome é Joao Santos e estou com dor de barriga.",
+        "timestamp": "2026-04-23T14:17:19.445686+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá João Santos, obrigado por se identificar.\n\nEntendi que você está com **dor de barriga**. Para eu poder te orientar melhor, preciso entender melhor o que está acontecendo:\n\n1. Há quanto tempo começou essa dor?\n2. Qual a intensidade dela em uma escala de 0 a 10 (sendo 0 nenhuma dor e 10 a pior dor imaginável)?\n3. A dor vem com outros sintomas, como náuseas, vômito, diarreia, febre, prisão de ventre ou inchaço?\n\nEnquanto isso, você tem alguma condição de saúde pré-existente (como gastrite, refluxo, intolerância alimentar, etc.) ou toma algum medicamento regularmente?\n\nPode me contar esses detalhes? Estou aqui para te ajudar.",
+        "timestamp": "2026-04-23T14:17:19.464813+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C064",
+    "session_id": "167cbc77-e3c6-4442-ac47-ce91a49fbd7b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o Joao Santos.",
+        "timestamp": "2026-04-23T14:18:29.819332+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! Bem-vindo.\n\nNão encontrei seu cadastro em nosso sistema com esse nome. Vou tratá-lo como paciente anônimo (P000) por enquanto.\n\n**Como posso ajudar você hoje?**  \nPor favor, me conte quais sintomas ou queixas você está sentindo. Estou aqui para fazer uma triagem e orientá-lo da melhor forma possível.",
+        "timestamp": "2026-04-23T14:18:29.830543+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C065",
+    "session_id": "ac434544-8dac-44fb-b725-b21edcc341a9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o João Santos",
+        "timestamp": "2026-04-23T14:19:36.946261+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, **João Santos**! 👋\n\nSeja bem-vindo. Vejo que você tem **58 anos**, **diabetes tipo 2** e **colesterol alto**, e está usando **metformina 850mg** e **sinvastatina 20mg** diariamente. Na última avaliação (de 19/04), você relatou formigamento nos pés, sede excessiva e cansaço com glicemia elevada (285).\n\nComo posso ajudar hoje? Por favor, me conte quais sintomas ou preocupações está sentindo no momento.",
+        "timestamp": "2026-04-23T14:19:36.954539+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C066",
+    "session_id": "9a3c950d-9914-44fd-a7d4-27fefae09f88",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:27:48.747612+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T14:27:48.754395+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Há 2 horas",
+        "timestamp": "2026-04-23T14:27:48.764773+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T14:27:48.771945+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 5, sem condições pré-existentes",
+        "timestamp": "2026-04-23T14:27:48.786338+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T14:27:48.792529+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C067",
+    "session_id": "40f7f180-5e94-4f60-bb3b-8382ebcab6db",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Coceira leve no braço",
+        "timestamp": "2026-04-23T14:27:48.812239+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-23T14:27:48.856424+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 dia",
+        "timestamp": "2026-04-23T14:27:48.867995+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-04-23T14:27:48.874558+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Intensidade 2",
+        "timestamp": "2026-04-23T14:27:48.888001+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟢 **Urgência baixa** — Os sintomas parecem leves. Recomendo repouso, hidratação e observação. Se persistirem por mais de 3 dias, procure um médico.\n\n**Sintomas relatados:** Coceira leve no braço\n**Classificação:** baixa\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-04-23T14:27:48.894488+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C068",
+    "session_id": "9140c351-6f75-4131-b88b-1e37d7e71790",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:27:58.720965+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!**  \nEntendi que você está com **dor de cabeça**. Vamos fazer uma triagem rápida e segura.\n\nPara eu poder te orientar melhor, poderia responder essas perguntas?\n\n1. **Há quanto tempo** está sentindo essa dor de cabeça?\n2. Qual a **intensidade** dela de 0 a 10? (0 = nenhuma dor, 10 = a pior dor da sua vida)\n3. A dor é **forte e repentina**, ou veio aos poucos?\n4. Você tem algum outro sintoma junto? (ex: enjoo, vômito, visão embaçada, rigidez na nuca, febre, fraqueza em algum lado do corpo, confusão...)\n\nEnquanto isso, me diga também:  \n- Você toma algum remédio regularmente ou tem alguma doença crônica (pressão alta, enxaqueca, sinusite, etc.)?\n\nPode responder com o que conseguir. Estou aqui para te ajudar!",
+        "timestamp": "2026-04-23T14:27:58.727600+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C069",
+    "session_id": "aa6db69c-6e87-491a-b3a5-9cbf8a4760a9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça",
+        "timestamp": "2026-04-23T14:28:11.986628+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá!** Sinto muito que você esteja com dor de cabeça. 😔\n\nPara eu te ajudar da melhor forma possível, preciso entender melhor o que está acontecendo. Pode me responder estas perguntas?\n\n1. Há quanto tempo está sentindo essa dor de cabeça?\n2. Como você classificaria a intensidade dela de **0 a 10**? (0 = nenhuma dor, 10 = a pior dor da vida)\n3. A dor é em algum local específico (testa, têmporas, nuca, atrás dos olhos...)?\n4. Você toma algum medicamento regularmente ou tem alguma condição de saúde (pressão alta, enxaqueca, ansiedade, etc.)?\n\nEnquanto isso, me conte o que já tentou (remédio, repouso, hidratação...) e se a dor está piorando, melhorando ou permanecendo igual.\n\nEstou aqui para te orientar! Aguardo suas respostas.",
+        "timestamp": "2026-04-23T14:28:11.995913+00:00"
+      },
+      {
+        "role": "user",
+        "content": "A dor é na testa",
+        "timestamp": "2026-04-23T14:28:19.597098+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Entendi**, a dor está localizada na testa.\n\nVou repetir e completar as perguntas importantes para avaliar corretamente:\n\n1. **Há quanto tempo** está sentindo essa dor de cabeça? (horas, dias, semanas?)\n2. **Intensidade** de 0 a 10? (0 = sem dor, 10 = insuportável)\n3. A dor é **pulsante**, **pressão forte**, ou **aperto**?\n4. Tem algum outro sintoma junto? (febre, náusea, vômito, sensibilidade à luz ou som, visão embaçada, rigidez no pescoço, coriza, tosse?)\n5. Você tomou algum remédio para dor hoje? Qual e quanto tempo atrás?\n6. Tem histórico de enxaqueca, sinusite, problemas de visão ou pressão alta?\n\nPor favor, responda o que conseguir.  \nQuanto mais detalhes, melhor consigo classificar a urgência e te dar a orientação mais segura.\n\nEstou aguardando sua resposta!",
+        "timestamp": "2026-04-23T14:28:19.610428+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C070",
+    "session_id": "8744f89f-b5ad-4a1f-80c8-eaab93715ac0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-04-23T14:28:27.708920+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 👋\n\nBem-vindo ao atendimento de triagem e orientação em saúde.\n\nComo posso te ajudar hoje? Por favor, me conte quais sintomas ou queixas você está sentindo. \n\nEstou aqui para te escutar e te orientar da melhor forma possível.",
+        "timestamp": "2026-04-23T14:28:27.718821+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C071",
+    "session_id": "7f0ffe6d-0acf-421c-8bf2-390fd267bed5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tudo bem?",
+        "timestamp": "2026-04-23T14:28:35.147198+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Sim, tudo bem por aqui! 😊\n\nE com você, como está se sentindo hoje?\n\nPode me contar o que está acontecendo ou se tem algum sintoma que gostaria de conversar. Estou aqui para ajudar com uma triagem e orientação.",
+        "timestamp": "2026-04-23T14:28:35.154924+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C072",
+    "session_id": "f4842fbc-c2e7-4042-8fc0-7158ce141da9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, meu nome é Joao Santos.",
+        "timestamp": "2026-04-23T14:31:45.481367+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "**Olá, João Santos!**  \n\nEncontrei seu cadastro (P002). Você tem 58 anos e registra diabetes tipo 2 e colesterol alto.\n\nPara confirmar sua identidade e ter acesso ao seu histórico completo, pode me informar **seu CPF** ou o **número da carteirinha do seu plano de saúde**?\n\nAssim que confirmar, posso ver suas informações e avaliações anteriores e te ajudar da melhor forma.  \n\nEstou aqui para te orientar! 😊",
+        "timestamp": "2026-04-23T14:31:45.489038+00:00"
+      },
+      {
+        "role": "user",
+        "content": "11777961637",
+        "timestamp": "2026-04-23T14:32:43.469064+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado por informar o número.\n\nPara validar corretamente, por favor envie o **CPF no formato com pontos e traço** (exemplo: 111.777.961-63) ou o número da **carteirinha do plano de saúde**.\n\nPode colar aqui do jeito que está no seu documento? Assim consigo confirmar com segurança.",
+        "timestamp": "2026-04-23T14:32:43.490464+00:00"
+      },
+      {
+        "role": "user",
+        "content": "117.779.616-37",
+        "timestamp": "2026-04-23T14:33:26.266319+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Desculpe, mas os dados do CPF informado **não conferem** com o cadastro do João Santos (P002).\n\nComo a identidade não pôde ser verificada, vou tratar esta conversa como **paciente anônimo (P000)**, sem acesso ao histórico médico.\n\n---\n\n**Como posso te ajudar hoje?**  \nPor favor, me conte quais sintomas ou queixas você está sentindo para que eu possa fazer a triagem corretamente.\n\nExemplos: dor, febre, falta de ar, mal-estar, etc.\n\nEstou à disposição!",
+        "timestamp": "2026-04-23T14:33:26.286794+00:00"
+      }
+    ]
+  }
+]

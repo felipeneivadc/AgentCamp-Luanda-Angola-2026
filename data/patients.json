@@ -1,0 +1,102 @@
+[
+  {
+    "id": "P001",
+    "name": "Maria Silva",
+    "cpf": "123.456.789-00",
+    "health_plan": {
+      "provider": "Unimed",
+      "card_number": "UN-2026-001234"
+    },
+    "age": 34,
+    "gender": "F",
+    "conditions": [
+      "hipertensão"
+    ],
+    "medications": [
+      "losartana 50mg"
+    ],
+    "allergies": [
+      "dipirona"
+    ],
+    "created_at": "2026-03-15T10:00:00"
+  },
+  {
+    "id": "P002",
+    "name": "João Santos",
+    "cpf": "987.654.321-00",
+    "health_plan": {
+      "provider": "Bradesco Saúde",
+      "card_number": "BS-2026-005678"
+    },
+    "age": 58,
+    "gender": "M",
+    "conditions": [
+      "diabetes tipo 2",
+      "colesterol alto"
+    ],
+    "medications": [
+      "metformina 850mg",
+      "sinvastatina 20mg"
+    ],
+    "allergies": [],
+    "created_at": "2026-03-20T14:30:00"
+  },
+  {
+    "id": "P003",
+    "name": "Ana Costa",
+    "cpf": "456.789.123-00",
+    "health_plan": null,
+    "age": 25,
+    "gender": "F",
+    "conditions": [],
+    "medications": [],
+    "allergies": [
+      "penicilina"
+    ],
+    "created_at": "2026-04-01T09:15:00"
+  },
+  {
+    "id": "P004",
+    "name": "Carlos Oliveira",
+    "cpf": "321.654.987-00",
+    "health_plan": {
+      "provider": "SulAmérica",
+      "card_number": "SA-2026-009012"
+    },
+    "age": 72,
+    "gender": "M",
+    "conditions": [
+      "DPOC",
+      "hipertensão",
+      "arritmia"
+    ],
+    "medications": [
+      "enalapril 10mg",
+      "amiodarona 200mg",
+      "salbutamol inalatório"
+    ],
+    "allergies": [
+      "AAS"
+    ],
+    "created_at": "2026-04-05T11:00:00"
+  },
+  {
+    "id": "P005",
+    "name": "Fernanda Lima",
+    "cpf": "654.321.987-00",
+    "health_plan": {
+      "provider": "Amil",
+      "card_number": "AM-2026-003456"
+    },
+    "age": 41,
+    "gender": "F",
+    "conditions": [
+      "asma"
+    ],
+    "medications": [
+      "budesonida inalatória"
+    ],
+    "allergies": [],
+    "created_at": "2026-04-10T16:45:00"
+  }
+]

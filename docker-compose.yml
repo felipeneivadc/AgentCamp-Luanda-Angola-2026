@@ -1,0 +1,39 @@
+# ============================================================================
+# Docker Compose — Orquestração dos containers (API + UI)
+# ============================================================================
+# Sobe dois containers em paralelo:
+#   - api: FastAPI backend na porta 8000
+#   - ui: Streamlit frontend na porta 8501
+#
+# Para usar:
+#   docker-compose up --build      → Build + start
+#   docker-compose down             → Para tudo
+#   docker-compose logs -f api      → Ver logs da API
+#
+# Pré-requisitos:
+#   - Docker e Docker Compose instalados
+#   - Arquivo .env na raiz do projeto (copie de .env.example)
+# ============================================================================
+
+services:
+
+  # ── Backend: FastAPI ─────────────────────────────────────────────────
+  api:
+    build: .                        # Usa o Dockerfile da raiz
+    ports:
+      - "8000:8000"                 # host:container — acesso via http://localhost:8000
+    env_file:
+      - .env                        # Carrega variáveis de ambiente do .env
+    volumes:
+      - ./data:/app/data            # Monta pasta data/ para persistência entre restarts
+
+  # ── Frontend: Streamlit ──────────────────────────────────────────────
+  ui:
+    build: .                        # Usa o mesmo Dockerfile (mesma imagem)
+    command: streamlit run src/ui/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"                 # Acesso via http://localhost:8501
+    env_file:
+      - .env
+    depends_on:
+      - api                         # Garante que a API sobe antes da UI
