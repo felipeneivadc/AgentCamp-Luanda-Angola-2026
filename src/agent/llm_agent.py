@@ -191,10 +191,17 @@ async def _get_agent() -> Agent:
     if _agent is not None:
         return _agent
 
+    credential_kwargs = {}
+    if settings.azure_tenant_id:
+        credential_kwargs["additionally_allowed_tenants"] = [settings.azure_tenant_id]
+
     _client = FoundryChatClient(
         project_endpoint=settings.azure_ai_foundry_endpoint,
         model=settings.azure_openai_deployment,
-        credential=DefaultAzureCredential(),
+        credential=DefaultAzureCredential(
+            exclude_shared_token_cache_credential=True,
+            **({"authority": f"https://login.microsoftonline.com/{settings.azure_tenant_id}"} if settings.azure_tenant_id else {}),
+        ),
     )
 
     _agent = Agent(

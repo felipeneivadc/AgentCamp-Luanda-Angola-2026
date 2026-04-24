@@ -2,6 +2,22 @@
     "version": "2.0.0",
     "tasks": [
         {
+            "label": "Azure: Login (tenant correto)",
+            "type": "process",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-Command",
+                "$tenantId = (Get-Content '.env' | Where-Object { $_ -match '^AZURE_TENANT_ID=(.+)$' } | ForEach-Object { $Matches[1] }); if (-not $tenantId) { Write-Host 'AZURE_TENANT_ID nao configurado no .env — pulando login' -ForegroundColor DarkGray; exit 0 }; $current = (az account show --query tenantId -o tsv 2>$null); if ($current -eq $tenantId) { Write-Host \"Ja logado no tenant correto ($tenantId)\" -ForegroundColor Green } else { Write-Host \"Login necessario no tenant $tenantId\" -ForegroundColor Yellow; az login --use-device-code --tenant $tenantId }"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "focus": true
+            },
+            "problemMatcher": []
+        },
+        {
             "label": "Setup: Instalar dependências",
             "type": "shell",
             "command": ".venv\\Scripts\\pip.exe install -e \".[dev]\"",
@@ -54,8 +70,8 @@
         },
         {
             "label": "🚀 Iniciar Aplicação (API + UI)",
-            "dependsOn": ["API: FastAPI (porta 8000)", "UI: Streamlit (porta 8501)"],
-            "dependsOrder": "parallel",
+            "dependsOn": ["Azure: Login (tenant correto)", "API: FastAPI (porta 8000)", "UI: Streamlit (porta 8501)"],
+            "dependsOrder": "sequence",
             "group": {
                 "kind": "build",
                 "isDefault": true

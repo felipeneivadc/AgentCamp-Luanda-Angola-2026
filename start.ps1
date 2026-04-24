@@ -34,15 +34,45 @@ Write-Host "      Dependencias OK" -ForegroundColor Green
 
 # ── 3. Arquivo .env ──────────────────────────────────────────────────────────
 if (-not (Test-Path ".env")) {
-    Write-Host "[3/4] Criando .env a partir do .env.example..." -ForegroundColor Yellow
+    Write-Host "[3/5] Criando .env a partir do .env.example..." -ForegroundColor Yellow
     Copy-Item .env.example .env
     Write-Host "      .env criado (edite com suas credenciais Azure)" -ForegroundColor Green
 } else {
-    Write-Host "[3/4] .env encontrado" -ForegroundColor Green
+    Write-Host "[3/5] .env encontrado" -ForegroundColor Green
 }
 
-# ── 4. Inicia API + UI ──────────────────────────────────────────────────────
-Write-Host "[4/4] Iniciando servicos..." -ForegroundColor Yellow
+# ── 4. Azure Login (garante tenant correto) ──────────────────────────────────
+# Lê AZURE_TENANT_ID do .env para garantir autenticação no tenant certo.
+$tenantId = (Get-Content ".env" | Where-Object { $_ -match "^AZURE_TENANT_ID=(.+)$" } | ForEach-Object { $Matches[1] })
+
+if ($tenantId) {
+    Write-Host "[4/5] Verificando login Azure (tenant: $tenantId)..." -ForegroundColor Yellow
+
+    # Verifica se já está logado no tenant correto
+    $currentTenant = $null
+    try {
+        $currentTenant = (az account show --query "tenantId" -o tsv 2>$null)
+    } catch { }
+
+    if ($currentTenant -eq $tenantId) {
+        Write-Host "      Ja logado no tenant correto" -ForegroundColor Green
+    } else {
+        Write-Host "      Login necessario no tenant $tenantId" -ForegroundColor Yellow
+        Write-Host "      Abrindo autenticacao via device code..." -ForegroundColor Yellow
+        az login --use-device-code --tenant $tenantId
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "      ERRO: Falha no login Azure. O agente LLM nao funcionara." -ForegroundColor Red
+            Write-Host "      A aplicacao continuara com o motor de regras (fallback)." -ForegroundColor DarkYellow
+        } else {
+            Write-Host "      Login Azure OK" -ForegroundColor Green
+        }
+    }
+} else {
+    Write-Host "[4/5] AZURE_TENANT_ID nao configurado no .env (pulando login Azure)" -ForegroundColor DarkGray
+}
+
+# ── 5. Inicia API + UI ──────────────────────────────────────────────────────
+Write-Host "[5/5] Iniciando servicos..." -ForegroundColor Yellow
 Write-Host ""
 
 # Libera portas caso algo esteja rodando

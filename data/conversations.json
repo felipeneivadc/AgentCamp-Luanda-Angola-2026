@@ -1872,5 +1872,131 @@
         "timestamp": "2026-04-23T17:28:49.601957+00:00"
       }
     ]
+  },
+  {
+    "id": "C085",
+    "session_id": "afe1c4fc-759e-4acd-9d70-8aa60b2c7eba",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou Ana Paula, estou com dor de garganta.",
+        "timestamp": "2026-04-24T11:10:57.415617+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-24T11:10:57.469576+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C086",
+    "session_id": "06d31c63-5405-474f-90f2-0f572963d450",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, sou Ana Paula, estou com dor de garganta.",
+        "timestamp": "2026-04-24T11:18:03.283401+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-24T11:18:03.294924+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C087",
+    "session_id": "17a1edf9-6328-489e-b2b3-cedcf27cef61",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, sou a Ana Paula e estou com dor de garganta",
+        "timestamp": "2026-04-24T11:20:54.082426+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-04-24T11:20:54.099249+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C088",
+    "session_id": "53fa9826-e7e6-4946-9ffc-553e39fb4f58",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, sou a Ana Paula e estou com dor de garganta",
+        "timestamp": "2026-04-24T11:28:20.535272+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, Ana Paula! Não encontrei nenhum registro seu no sistema. Para podermos continuar, você poderia fornecer um documento de identificação? Pode ser o CPF ou o número da carteirinha do plano de saúde. Se preferir, também posso atender você como paciente anônima. Como você gostaria de proceder?",
+        "timestamp": "2026-04-24T11:28:20.548709+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C089",
+    "session_id": "9b08234f-6e22-4f95-90c7-7f427f0601fc",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, estou com dor de garganta.",
+        "timestamp": "2026-04-24T11:29:41.052704+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Para poder te ajudar melhor, você poderia me informar há quanto tempo você está com essa dor de garganta? Além disso, você poderia classificar a intensidade da dor em uma escala de 0 a 10, onde 0 é sem dor e 10 é a pior dor que você já sentiu?",
+        "timestamp": "2026-04-24T11:29:41.061666+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Eu sinto essa dor a desde 2 dias atrás. A escala de 2 está em 7.",
+        "timestamp": "2026-04-24T11:30:21.679655+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado por compartilhar essas informações. Além da dor de garganta, você está apresentando algum outro sintoma, como febre, tosse ou dificuldade para engolir? Você possui alguma condição de saúde pré-existente ou está usando alguma medicação atualmente?",
+        "timestamp": "2026-04-24T11:30:21.698547+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Eu sinto apenas um pigarro na garganta.",
+        "timestamp": "2026-04-24T11:30:59.626316+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. E quanto às condições de saúde pré-existentes, você tem alguma que eu deva saber, como alergias, asma ou outra doença? E você tem tomado algum medicamento para aliviar a dor ou o desconforto na garganta?",
+        "timestamp": "2026-04-24T11:30:59.654029+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Não, não tenho nenhum problema de saúde eSIM, tenho tomado ibuprofeno.",
+        "timestamp": "2026-04-24T11:31:48.456557+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigada pelas informações. Agora, considerando que você está com dor de garganta há 2 dias, com intensidade 7 na escala de dor, e que está usando ibuprofeno, a próxima etapa é classificar a urgência da sua situação.\n\nCom base nos sintomas relatados, eu recomendaria um acompanhamento, considerando que a dor é significativa. Vou registrar essa avaliação agora.Registrei sua avaliação com a classificação de urgência média. Recomendo agendar uma consulta em breve para um acompanhamento mais detalhado.\n\nSe precisar de mais alguma orientação ou tiver mais sintomas para relatar, estou à disposição!",
+        "timestamp": "2026-04-24T11:31:48.470289+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C090",
+    "session_id": "8d949640-6e8e-4f35-836d-ad3f87b3a5db",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, sou o João santos",
+        "timestamp": "2026-04-24T11:41:07.949147+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! Você está registrado como tendo diabetes tipo 2 e colesterol alto. Para continuar, poderia me informar um documento para que eu possa confirmar sua identidade? Você pode fornecer seu CPF ou o número da carteirinha do plano de saúde?",
+        "timestamp": "2026-04-24T11:41:07.958330+00:00"
+      }
+    ]
   }
 ]

@@ -28,6 +28,7 @@ class Settings(BaseSettings):
     # Credenciais para o LLM que faz a triagem inteligente.
     # Usa DefaultAzureCredential (az login para dev local, Managed Identity em prod).
     # Se não configurado, o app usa o motor de regras como fallback.
+    azure_tenant_id: str = ""             # Tenant ID do Azure (força login no tenant correto)
     azure_ai_foundry_endpoint: str = ""   # Endpoint do projeto no AI Foundry
     azure_openai_deployment: str = "grok-4-20-non-reasoning"  # Nome do modelo deployado
 
