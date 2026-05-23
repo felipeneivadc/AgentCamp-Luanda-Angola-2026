@@ -1998,5 +1998,333 @@
         "timestamp": "2026-04-24T11:41:07.958330+00:00"
       }
     ]
+  },
+  {
+    "id": "C091",
+    "session_id": "67c0b3bc-3db7-4a4f-9cbc-a8940596b843",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, eu sou o Joao Santos.",
+        "timestamp": "2026-04-24T18:06:40.492617+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! Para confirmarmos sua identidade, por favor, informe seu CPF ou o número da sua carteirinha do plano de saúde.",
+        "timestamp": "2026-04-24T18:06:40.502795+00:00"
+      },
+      {
+        "role": "user",
+        "content": "987.654.321-00",
+        "timestamp": "2026-04-24T18:07:55.048326+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela confirmação, João! \n\nVocê tem 58 anos e possui algumas condições de saúde, como diabetes tipo 2 e colesterol alto. Atualmente, está utilizando metformina (850mg) e sinvastatina (20mg). \n\nVejo que, na sua última avaliação, você relatou sintomas como formigamento nos pés, sede excessiva e cansaço, e foi recomendado agendar uma consulta com um endocrinologista devido a uma possível descompensação da glicemia.\n\nComo posso ajudá-lo hoje? Você está enfrentando algum sintoma específico?",
+        "timestamp": "2026-04-24T18:07:55.060334+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C092",
+    "session_id": "0ff173bd-da02-4efc-96c1-a6c71ebf3328",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, estou com dor de cabeça",
+        "timestamp": "2026-05-23T09:48:22.922376+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Para te ajudar melhor, poderia me informar há quanto tempo você está com essa dor de cabeça? E, em uma escala de 0 a 10, qual a intensidade dessa dor?",
+        "timestamp": "2026-05-23T09:48:22.931991+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 semana e 7",
+        "timestamp": "2026-05-23T09:48:46.449403+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Além da dor de cabeça, você tem algum outro sintoma associado? E você possui alguma condição de saúde pré-existente ou está usando algum medicamento?",
+        "timestamp": "2026-05-23T09:48:46.463720+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Então eu já tenho cadastro ai, quer validar?",
+        "timestamp": "2026-05-23T09:49:29.397473+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Claro! Por favor, me informe seu nome completo para que eu possa buscar o seu cadastro.",
+        "timestamp": "2026-05-23T09:49:29.413426+00:00"
+      },
+      {
+        "role": "user",
+        "content": "João Santos",
+        "timestamp": "2026-05-23T09:49:49.942883+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Encontrei seu cadastro, João Santos. Agora, por favor, me informe um documento para confirmar sua identidade: pode ser o CPF ou o número da carteirinha do seu plano de saúde.",
+        "timestamp": "2026-05-23T09:49:49.966409+00:00"
+      },
+      {
+        "role": "user",
+        "content": "987.654.321-00",
+        "timestamp": "2026-05-23T09:50:11.254127+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela confirmação, João! Vejo que você tem 58 anos e possui histórico de diabetes tipo 2 e colesterol alto. Atualmente, você está utilizando metformina 850mg e sinvastatina 20mg.\n\nAgora, com relação à sua dor de cabeça, poderia me informar se você notou alguma piora ou melhora nos últimos dias? Além disso, está tendo sintomas como náuseas ou visão turva?",
+        "timestamp": "2026-05-23T09:50:11.262179+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Pouca melhora e estou sim com náuseas",
+        "timestamp": "2026-05-23T09:52:11.915862+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, João. A presença de náuseas junto com a dor de cabeça e a intensidade que você mencionou pode ser um sinal de que a situação precisa de atenção. Com base nas informações que você forneceu, vamos classificar sua condição.\n\nConsiderando a intensidade da dor, a duração, e os sintomas associados, acredito que você está em uma situação de **alta urgência**. É recomendável procurar um pronto-socorro nas próximas horas.\n\nVou registrar esses dados agora. Um momento, por favor.Registrei sua avaliação com urgência alta. É importante que você procure um pronto-socorro o mais rápido possível devido à dor intensa e às náuseas.\n\nSe precisar de mais alguma coisa ou tiver dúvidas, estou à disposição. Cuide-se!",
+        "timestamp": "2026-05-23T09:52:11.936384+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Olá.",
+        "timestamp": "2026-05-23T09:53:14.503380+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Como posso ajudar você hoje?",
+        "timestamp": "2026-05-23T09:53:14.513884+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C093",
+    "session_id": "d062d184-42fc-4225-a5ee-340faec8feaa",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá",
+        "timestamp": "2026-05-23T09:59:04.643413+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Como posso ajudá-lo hoje? Se você está sentindo algum sintoma, sinta-se à vontade para me contar.",
+        "timestamp": "2026-05-23T09:59:04.653476+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C094",
+    "session_id": "b08a3d30-f909-49dd-bd5f-6429db338540",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, tudo bem?",
+        "timestamp": "2026-05-23T10:06:26.205121+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 👋 Sou o agente de saúde e estou aqui para te ajudar.\n\nPor favor, me conte: **como você está se sentindo? Tem algum sintoma?**",
+        "timestamp": "2026-05-23T10:06:26.222394+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça a 1 semana",
+        "timestamp": "2026-05-23T10:07:35.472429+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-05-23T10:07:35.499712+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 semana",
+        "timestamp": "2026-05-23T10:07:47.199912+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-05-23T10:07:47.220481+00:00"
+      },
+      {
+        "role": "user",
+        "content": "8",
+        "timestamp": "2026-05-23T10:08:19.519925+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça a 1 semana\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-05-23T10:08:19.533347+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C095",
+    "session_id": "0501cb24-ae3d-4099-af29-80f7d863b5e4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, tudo bem?",
+        "timestamp": "2026-05-23T10:09:19.412437+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Tudo bem, e você? Como posso ajudá-lo hoje? Se tiver algum sintoma ou preocupação, sinta-se à vontade para compartilhar.",
+        "timestamp": "2026-05-23T10:09:19.421191+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C096",
+    "session_id": "ff014659-08f9-40bd-9221-1c4bc20daabb",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, tudo bem?",
+        "timestamp": "2026-05-23T11:31:09.976587+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! Tudo bem, e você? Como posso ajudá-lo hoje?",
+        "timestamp": "2026-05-23T11:31:10.007847+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Estou com muita dor de cabeça",
+        "timestamp": "2026-05-23T11:31:30.896446+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Sinto muito que você esteja se sentindo assim. Para que eu possa entender melhor a sua situação, poderia me informar há quanto tempo você está com essa dor de cabeça e qual a intensidade dela em uma escala de 0 a 10?",
+        "timestamp": "2026-05-23T11:31:30.935797+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 semana e intensidade de 8",
+        "timestamp": "2026-05-23T11:31:52.233028+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendo. Além disso, você tem alguma condição pré-existente ou está utilizando alguma medicação atualmente? E a dor de cabeça tem apresentado alguma melhora ou piora recente?",
+        "timestamp": "2026-05-23T11:31:52.253530+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Eu já fui atendido por vocÊs, poderia verificar?",
+        "timestamp": "2026-05-23T11:33:40.945828+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Claro! Para localizar seu histórico, preciso do seu nome completo. Você pode me informar, por favor?",
+        "timestamp": "2026-05-23T11:33:40.984264+00:00"
+      },
+      {
+        "role": "user",
+        "content": "João Santos",
+        "timestamp": "2026-05-23T11:34:07.638014+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Encontrei seu cadastro, João Santos. Você tem 58 anos e possui histórico de diabetes tipo 2 e colesterol alto. \n\nPara confirmar sua identidade, poderia me informar o seu CPF ou o número da carteirinha do plano de saúde?",
+        "timestamp": "2026-05-23T11:34:07.661310+00:00"
+      },
+      {
+        "role": "user",
+        "content": "987.654.321-00",
+        "timestamp": "2026-05-23T11:34:28.142640+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela confirmação, João. \n\nRevisei seu histórico e vi que você esteve conosco anteriormente com uma avaliação que indicava dor de cabeça intensa e náuseas, com recomendação de procurar pronto-socorro. \n\nAgora, em relação à dor de cabeça de uma semana com intensidade 8, preciso de mais algumas informações:\n\n1. A dor é constante ou varia em intensidade?\n2. Você notou algum gatilho, como luz forte ou barulho?\n3. Tem tido outros sintomas associados, como náuseas, vômitos ou sensibilidade à luz?",
+        "timestamp": "2026-05-23T11:34:28.164355+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Dor constante e tenho vômitos e sensibilidade a luz",
+        "timestamp": "2026-05-23T11:35:11.954106+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com esses sintomas — dor de cabeça constante, vômitos e sensibilidade à luz — a situação parece ser mais grave. \n\nClassificamos essa condição como uma **emergência**. Recomendo que você procure um pronto-socorro imediatamente ou entre em contato com o SAMU (192).\n\nAlém disso, posso registrar essa avaliação para controle. Posso continuar com o registro agora?",
+        "timestamp": "2026-05-23T11:35:11.975283+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Sim",
+        "timestamp": "2026-05-23T11:35:40.115554+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Registrei sua avaliação com sucesso, João. \n\n### Resumo da Avaliação:\n- **Sintomas:** dor de cabeça constante, vômitos, sensibilidade à luz\n- **Urgência:** emergência\n- **Recomendação:** Procurar pronto-socorro imediatamente ou contatar o SAMU (192).\n\nPor favor, não hesite em buscar ajuda médica imediatamente. Cuide-se e espero que você se recupere logo! Se precisar de mais alguma coisa, estou à disposição.",
+        "timestamp": "2026-05-23T11:35:40.154934+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C097",
+    "session_id": "a27deb62-83a2-471a-83ef-67930921ca31",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, meu nome é Joao Santos.",
+        "timestamp": "2026-05-23T11:36:31.620848+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá, João Santos! É um prazer atendê-lo. \n\nVocê possui um histórico de diabetes tipo 2 e colesterol alto. Para seguirmos, por gentileza, poderia me informar seu CPF ou o número da carteirinha do seu plano de saúde para confirmar sua identidade?",
+        "timestamp": "2026-05-23T11:36:31.646219+00:00"
+      }
+    ]
+  },
+  {
+    "id": "C098",
+    "session_id": "2d86da7f-66b3-41bf-bf0a-b1004069e50c",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Olá, tudo bem?",
+        "timestamp": "2026-05-23T11:38:32.297215+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Olá! 👋 Sou o agente de saúde e estou aqui para te ajudar.\n\nPor favor, me conte: **como você está se sentindo? Tem algum sintoma?**",
+        "timestamp": "2026-05-23T11:38:32.330969+00:00"
+      },
+      {
+        "role": "user",
+        "content": "Estou com dor de cabeça a 1 semana",
+        "timestamp": "2026-05-23T11:39:07.581913+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Vou te ajudar com isso. Preciso de mais algumas informações.\n\n**Há quanto tempo esses sintomas começaram?**",
+        "timestamp": "2026-05-23T11:39:07.604984+00:00"
+      },
+      {
+        "role": "user",
+        "content": "1 semana",
+        "timestamp": "2026-05-23T11:39:45.020615+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Obrigado pela informação.\n\n**De 0 a 10, qual a intensidade do desconforto?**",
+        "timestamp": "2026-05-23T11:39:45.053176+00:00"
+      },
+      {
+        "role": "user",
+        "content": "10",
+        "timestamp": "2026-05-23T11:40:01.363366+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "Com base nos sintomas que você relatou, a triagem indica:\n\n🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.\n\n**Sintomas relatados:** Estou com dor de cabeça a 1 semana\n**Classificação:** média\n\n⚕️ *Lembre-se: esta é apenas uma triagem inicial, não um diagnóstico. Consulte sempre um profissional de saúde.*",
+        "timestamp": "2026-05-23T11:40:01.401926+00:00"
+      }
+    ]
   }
 ]

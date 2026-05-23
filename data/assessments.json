@@ -104,5 +104,47 @@
     "symptoms": "Dor de garganta intensa (intensidade 7), pigarro na garganta.",
     "urgency": "🟡 média",
     "recommendation": "Agendar consulta em dias."
+  },
+  {
+    "id": "A007",
+    "patient_id": "P002",
+    "symptoms": "dor de cabeça intensa, náuseas, há 1 semana",
+    "urgency": "alta",
+    "recommendation": "Procurar pronto-socorro nas próximas horas devido a dor intensa e náuseas."
+  },
+  {
+    "id": "A008",
+    "patient_id": "P000",
+    "symptoms": [
+      "Estou com dor de cabeça a 1 semana"
+    ],
+    "answers": [
+      "1 semana",
+      "8"
+    ],
+    "urgency": "média",
+    "recommendation": "🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.",
+    "created_at": "2026-05-23T10:08:19.506352+00:00"
+  },
+  {
+    "id": "A009",
+    "patient_id": "P002",
+    "symptoms": "dor de cabeça constante, vômitos, sensibilidade à luz",
+    "urgency": "emergência",
+    "recommendation": "Procurar pronto-socorro imediatamente ou contatar o SAMU (192)."
+  },
+  {
+    "id": "A010",
+    "patient_id": "P000",
+    "symptoms": [
+      "Estou com dor de cabeça a 1 semana"
+    ],
+    "answers": [
+      "1 semana",
+      "10"
+    ],
+    "urgency": "média",
+    "recommendation": "🟡 **Urgência média** — Agende uma consulta médica nos próximos dias. Se os sintomas piorarem, procure atendimento imediato.",
+    "created_at": "2026-05-23T11:40:01.352386+00:00"
   }
 ]

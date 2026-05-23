@@ -6,7 +6,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.40-FF4B4B.svg)](https://streamlit.io/)
-[![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-LLM-0078D4.svg)](https://learn.microsoft.com/azure/ai-studio/)
+[![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-LLM-0078D4.svg)](https://learn.microsoft.com/azure/ai-foundry/)
 
 ---
 
@@ -24,6 +24,9 @@
 - [API Endpoints](#-api-endpoints)
 - [Como Funciona a Triagem](#-como-funciona-a-triagem)
 - [Tecnologias Utilizadas](#-tecnologias-utilizadas)
+- [Infraestrutura (Terraform)](#️-infraestrutura-terraform)
+- [Documentação Adicional](#-documentação-adicional)
+- [Licença](#-licença)
 
 ---
 
@@ -141,8 +144,11 @@ pip install -e ".[dev]"
 ### 4. Configure as variáveis de ambiente
 
 ```bash
-# Copie o arquivo de exemplo
+# Linux/macOS
 cp .env.example .env
+
+# Windows (PowerShell)
+Copy-Item .env.example .env
 
 # Edite com suas credenciais (se tiver Azure configurado)
 # Se não tiver, o agente usará o motor de regras automaticamente
@@ -256,8 +262,9 @@ O arquivo `.env` configura toda a aplicação. Veja o `.env.example` para o temp
 
 | Variável | Descrição | Obrigatória? |
 |---|---|---|
+| `AZURE_TENANT_ID` | Tenant do Azure (usado por `start.ps1` e pela task de login para evitar tenant mismatch) | ⚡ Para LLM |
 | `AZURE_AI_FOUNDRY_ENDPOINT` | Endpoint do projeto no AI Foundry | ⚡ Para LLM |
-| `AZURE_OPENAI_DEPLOYMENT` | Nome do deployment do modelo (ex: `gpt-4o`) | ⚡ Para LLM |
+| `AZURE_OPENAI_DEPLOYMENT` | Nome do deployment do modelo (ex: `gpt-4o`, `grok-4-20-non-reasoning`) | ⚡ Para LLM |
 | `AZURE_SPEECH_KEY` | Chave do Azure Speech Service | ⚡ Para voz |
 | `AZURE_SPEECH_ENDPOINT` | Endpoint do Speech (custom domain) | ⚡ Para voz |
 | `AZURE_SPEECH_REGION` | Região do Speech (ex: `eastus2`) | ⚡ Para voz |
@@ -284,6 +291,14 @@ uvicorn src.api.main:app --reload --port 8000
 # Em outro terminal, inicie o frontend
 streamlit run src/ui/app.py --server.port 8501
 ```
+
+### Modo 1b: Script `start.ps1` (Windows, one-click)
+
+```powershell
+.\start.ps1
+```
+
+O script cria o `.venv` se necessário, instala dependências, copia o `.env.example` para `.env` (se ainda não existir) e sobe API + UI automaticamente.
 
 ### Modo 2: Docker Compose (produção/demo)
 
@@ -368,6 +383,9 @@ docker run -p 8000:8000 --env-file .env live-agent-health
 ---
 
 ## 🩺 Como Funciona a Triagem
+
+> ℹ️ O fluxo abaixo (identificação por nome/CPF, consulta de histórico, medicações etc.) depende do **LLM com function calling** habilitado.
+> No modo **fallback** (sem Azure AI Foundry), o agente executa apenas a triagem por palavras-chave em [src/agent/agent.py](src/agent/agent.py) — sem identificação de paciente nem consulta de histórico.
 
 ```
 Paciente: "Olá, meu nome é João Santos"
@@ -473,6 +491,7 @@ terraform output ui_url
 - [Arquitetura detalhada](docs/architecture.md)
 - [Especificação do produto](docs/product-spec.md)
 - [Features (specs BDD)](docs/features/)
+- [Guia de contribuição](CONTRIBUTING.md)
 
 ---
 
